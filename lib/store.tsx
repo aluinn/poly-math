@@ -22,8 +22,8 @@ interface Store {
     lessonId: string,
     subject: SubjectId,
     outcome: LessonOutcome,
-  ) => { xpGained: number; firstTime: boolean; streakBefore: number; streakAfter: number };
-  completeReview: (results: { id: string; correct: boolean }[]) => { xpGained: number };
+  ) => { xpGained: number; firstTime: boolean; streakExtended: boolean };
+  completeReview: (results: { id: string; correct: boolean }[]) => { xpGained: number; streakExtended: boolean };
   updateSettings: (patch: Partial<Settings>) => void;
   resetProgress: () => Promise<void>;
   exportBackup: () => string;
@@ -106,14 +106,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         return {
           xpGained: res.xpGained,
           firstTime: res.firstTime,
-          streakBefore: before.streak.lastActive === t ? before.streak.current : before.streak.current,
-          streakAfter: res.progress.streak.current,
+          streakExtended: before.streak.lastActive !== t,
         };
       },
       completeReview(results) {
-        const res = applyReviewResult(ref.current, results, toDateKey());
+        const before = ref.current;
+        const t = toDateKey();
+        const res = applyReviewResult(before, results, t);
         commit(res.progress);
-        return { xpGained: res.xpGained };
+        return { xpGained: res.xpGained, streakExtended: before.streak.lastActive !== t };
       },
       updateSettings(patch) {
         commit({ ...ref.current, settings: { ...ref.current.settings, ...patch } });
