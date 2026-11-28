@@ -1,0 +1,64 @@
+{
+  "id": "hist-2",
+  "subject": "history",
+  "title": "Revolutions & Modernity",
+  "description": "Print, revolution, industry and war.",
+  "lessons": [
+    {
+      "id": "hist-printing-reformation",
+      "title": "The Printing Press and the Reformation",
+      "blurb": "How a new technology helped split Christian Europe.",
+      "intro": "Around 1450, Johannes Gutenberg of Mainz developed a printing press with movable metal type in Europe. Within decades, books were cheaper and more plentiful than ever. Then in 1517, a German monk named Martin Luther posted a set of arguments that spread with astonishing speed.",
+      "questions": [
+        { "type": "mcq", "prompt": "Who developed the movable-type printing press in Europe around 1450?", "options": ["Leonardo da Vinci", "Johannes Gutenberg", "Martin Luther", "Galileo"], "answer": 1, "explanation": "Printing with movable type had existed earlier in China and Korea. Gutenberg's innovation was a system suited to European alphabets, and his famous Bible dates from about 1455." },
+        { "type": "fill", "prompt": "In 1517 Martin Luther published his Ninety-Five ___ criticising church practices such as selling indulgences.", "answer": "Theses", "bank": ["Theses", "Laws", "Prayers", "Treaties"], "explanation": "Indulgences were certificates that supposedly reduced punishment for sins. Luther argued that salvation came by faith, not payment." },
+        { "type": "mcq", "prompt": "How did printing help Luther's ideas spread?", "options": ["It didn't", "Pamphlets and translations in everyday German could be produced cheaply and quickly, reaching huge audiences", "The Pope printed them", "Only through preaching"], "answer": 1, "explanation": "Luther became the best-selling author of his age. His German Bible (1522–34) also helped standardise the language." },
+        { "type": "tf", "prompt": "The Reformation was caused solely by the printing press.", "answer": false, "explanation": "Printing amplified the movement, but religious grievances, politics (German princes seeking independence from Rome) and earlier reformers like Wycliffe and Hus all mattered. Historians avoid single-cause explanations." },
+        { "type": "mcq", "prompt": "What was a long-term result of the Reformation?", "options": ["A single, united Church in Europe", "Western Christianity split into Catholic and Protestant churches, followed by decades of religious conflict", "The end of religion", "The end of printing"], "answer": 1, "explanation": "The split led to wars such as the Thirty Years' War (1618–48) and shaped debates about tolerance and the limits of authority." }
+      ],
+      "goDeeper": { "title": "Elizabeth Eisenstein, The Printing Revolution in Early Modern Europe", "kind": "book", "url": "https://en.wikipedia.org/wiki/Protestant_Reformation", "note": "A classic account of how printing changed culture, plus responses from historians who think she overstated it." }
+    },
+    {
+      "id": "hist-french-revolution",
+      "title": "The French Revolution",
+      "blurb": "From storming the Bastille to the Terror.",
+      "intro": "In 1789, France was in financial crisis and divided by rigid social ranks. What began as a call for reform became one of the most dramatic upheavals in European history, and gave us ideas and words (including 'left' and 'right') that we still use.",
+      "questions": [
+        { "type": "order", "prompt": "Put these events in order.", "items": ["The Estates-General meets and the Third Estate forms a National Assembly (1789)", "The Bastille is stormed (14 July 1789)", "Declaration of the Rights of Man and of the Citizen (August 1789)", "King Louis XVI is executed (January 1793)", "The Reign of Terror (1793–94)"], "explanation": "The Declaration proclaimed that 'men are born and remain free and equal in rights', but did not extend equal rights to women or enslaved people." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Estates-General", "right": "An old assembly representing clergy, nobility and commoners" }, { "left": "Third Estate", "right": "Everyone who wasn't clergy or nobility: about 98% of the people" }, { "left": "Bastille", "right": "A royal fortress-prison in Paris, symbol of royal power" }, { "left": "Reign of Terror", "right": "A period of mass executions in the name of defending the Revolution" }], "explanation": "Many thousands were executed during the Terror, including Robespierre himself in July 1794." },
+        { "type": "mcq", "prompt": "What was one major cause of the Revolution?", "options": ["A royal financial crisis, with heavy taxes falling on commoners while nobles and clergy were largely exempt", "A foreign invasion in 1788", "The printing press", "A plague"], "answer": 0, "explanation": "Debts from wars, including support for the American Revolution, plus bad harvests and Enlightenment ideas about rights and equality, created a perfect storm." },
+        { "type": "tf", "prompt": "Napoleon Bonaparte took power in a coup in 1799, ending the Revolution's republican phase.", "answer": true, "explanation": "He crowned himself Emperor in 1804. Historians debate whether he completed the Revolution (legal equality, the Napoleonic Code) or betrayed it." },
+        { "type": "mcq", "prompt": "Why do historians still argue about the Revolution?", "options": ["Because evidence is missing", "Because they disagree about its causes, whether violence was inevitable, and whether its legacy was liberating or tyrannical", "Because it didn't happen", "Because it only affected France"], "answer": 1, "explanation": "Burke thought it was reckless; Paine thought it was just. That debate, between reform and caution, still shapes politics today." }
+      ],
+      "goDeeper": { "title": "William Doyle, The French Revolution: A Very Short Introduction", "kind": "book", "url": "https://en.wikipedia.org/wiki/French_Revolution", "note": "A concise, balanced overview." }
+    },
+    {
+      "id": "hist-industrial-revolution",
+      "title": "The Industrial Revolution",
+      "blurb": "How Britain became the workshop of the world.",
+      "intro": "From about 1760, Britain began to shift from farming and handicrafts to machines, factories and steam power. Within a century, it transformed how people lived, worked and where they lived. Historians still argue about its costs and benefits.",
+      "questions": [
+        { "type": "mcq", "prompt": "Which of these was central to the early Industrial Revolution in Britain?", "options": ["Steam power, coal and mechanised textile production", "Electricity and the internet", "Nuclear power", "Sailing ships only"], "answer": 0, "explanation": "James Watt improved the steam engine in the 1770s; factories making cotton cloth became the leading industry." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Factory system", "right": "Workers gathered in one place to use machines under supervision" }, { "left": "Urbanisation", "right": "Growth of towns and cities as people move from the countryside" }, { "left": "Luddites", "right": "Workers who smashed machines they saw as threats to their livelihoods" }, { "left": "Enclosure", "right": "Fencing off common land into private farms" }], "explanation": "The Luddites (1811–16) weren't against technology as such; they were protesting about wages and working conditions." },
+        { "type": "mcq", "prompt": "Why did the Industrial Revolution begin in Britain? Which is a reason historians often cite?", "options": ["Plentiful coal, a growing empire and trade networks, and capital for investment", "Britain had no trade", "The Church ordered it", "It had no towns"], "answer": 0, "explanation": "Debates continue about which factors mattered most, and whether Britain's high wages encouraged labour-saving machines." },
+        { "type": "tf", "prompt": "Historians agree that ordinary workers' living standards rose quickly and steadily during the early Industrial Revolution.", "answer": false, "explanation": "The 'optimists' point to long-run rises in incomes; the 'pessimists' point to overcrowded cities, child labour, pollution and stagnant wages in the early decades. The debate has run for over a century." },
+        { "type": "mcq", "prompt": "Which long-term change did industrialisation help bring about?", "options": ["A big increase in global population and incomes in the long run, alongside new environmental and social problems", "The end of cities", "A decline in trade", "The end of agriculture's importance everywhere"], "answer": 0, "explanation": "Industrialisation raised average living standards dramatically over time, but it also began large-scale fossil-fuel use." }
+      ],
+      "goDeeper": { "title": "Robert C. Allen, The British Industrial Revolution in Global Perspective", "kind": "book", "url": "https://en.wikipedia.org/wiki/Industrial_Revolution", "note": "Argues that high wages and cheap energy explain why it started in Britain." }
+    },
+    {
+      "id": "hist-ww1-causes",
+      "title": "The Causes of the First World War",
+      "blurb": "How a murder in Sarajevo became a world war.",
+      "intro": "On 28 June 1914, Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, was assassinated in Sarajevo by Gavrilo Princip, a Bosnian Serb nationalist. Within six weeks, Europe's great powers were at war. Why did a single murder spark such a catastrophe?",
+      "questions": [
+        { "type": "mcq", "prompt": "Who was assassinated in Sarajevo on 28 June 1914?", "options": ["Kaiser Wilhelm II", "Archduke Franz Ferdinand of Austria-Hungary", "Tsar Nicholas II", "The British Prime Minister"], "answer": 1, "explanation": "His killing led Austria-Hungary, backed by Germany, to issue an ultimatum to Serbia. This is known as the July Crisis." },
+        { "type": "match", "prompt": "Match each long-term factor with its meaning.", "pairs": [{ "left": "Alliance system", "right": "Treaties that pulled allies into each other's quarrels" }, { "left": "Militarism", "right": "Large armies and war plans that put pressure on leaders to act fast" }, { "left": "Imperial rivalry", "right": "Competition for colonies and global power" }, { "left": "Nationalism", "right": "Strong national feeling, including Slavic movements in the Balkans" }], "explanation": "Students sometimes remember these as 'MAIN': Militarism, Alliances, Imperialism, Nationalism. It's a useful start, but historians insist that choices made in July 1914 matter just as much." },
+        { "type": "tf", "prompt": "Britain entered the war on 4 August 1914 after Germany invaded Belgium.", "answer": true, "explanation": "Britain had guaranteed Belgian neutrality in an 1839 treaty. Germany's attack on Belgium, part of its plan to defeat France quickly, brought Britain in." },
+        { "type": "mcq", "prompt": "How do historians disagree about responsibility for the war?", "options": ["Some, like Fritz Fischer, stress German aggression; others, like Christopher Clark, describe leaders 'sleepwalking' into catastrophe", "No one disagrees", "They all blame Britain", "They all blame Serbia"], "answer": 0, "explanation": "The Treaty of Versailles (1919) blamed Germany via the 'war guilt clause'. Modern historians argue about how much responsibility to assign to each of the great powers." },
+        { "type": "mcq", "prompt": "Why is historical causation hard to settle?", "options": ["Because history isn't real", "Because there are usually many interacting causes (long-term, medium-term and immediate triggers), and historians weigh them differently", "Because nobody writes about it", "Because dates are uncertain"], "answer": 1, "explanation": "Learning to separate underlying causes from triggers is one of the core skills of historical thinking." }
+      ],
+      "goDeeper": { "title": "Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914", "kind": "book", "url": "https://en.wikipedia.org/wiki/Causes_of_World_War_I", "note": "Pair it with Margaret MacMillan's The War That Ended Peace for a rich, readable view." }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sci-1",
+  "subject": "science",
+  "title": "How Science Works",
+  "description": "Testing ideas, scientific revolutions and why we trust results.",
+  "lessons": [
+    {
+      "id": "sci-falsification",
+      "title": "Popper and Falsification",
+      "blurb": "What makes a claim scientific?",
+      "intro": "How do we tell science from pseudoscience? The philosopher Karl Popper (1902–1994), in The Logic of Scientific Discovery (1934), gave a famous answer: a scientific claim must be falsifiable, meaning there must be some possible observation that would show it to be wrong.",
+      "questions": [
+        { "type": "mcq", "prompt": "What does it mean for a claim to be falsifiable?", "options": ["It is false", "Some possible observation could show it to be wrong", "It has been proven true", "It is popular"], "answer": 1, "explanation": "Falsifiable doesn't mean false. It means the claim sticks its neck out and risks being refuted by evidence." },
+        { "type": "mcq", "prompt": "Which of these claims is falsifiable?", "options": ["Everything happens for a reason we can't detect", "Pure water boils at 100 °C at sea-level pressure", "There's an invisible, undetectable dragon in my garage", "Some things can never be measured"], "answer": 1, "explanation": "We can test boiling points. The other claims are shielded from any possible test, which is why Popper thought they're not scientific, whatever their value in other ways." },
+        { "type": "tf", "prompt": "For Popper, no number of confirming observations can prove a universal law, but one clear counterexample can refute it.", "answer": true, "explanation": "Seeing a million white swans doesn't prove 'all swans are white'. One black swan refutes it. This asymmetry was Popper's solution to Hume's problem of induction." },
+        { "type": "order", "prompt": "Put Popper's cycle of science in order.", "items": ["Propose a bold hypothesis", "Deduce a testable prediction from it", "Try hard to refute it with a real test", "If it fails, reject or revise it; if it survives, accept it only tentatively"], "explanation": "Popper called surviving theories 'corroborated', not proven. Science, for him, is the cycle of conjecture and refutation." },
+        { "type": "mcq", "prompt": "Why did Popper admire Einstein's general relativity?", "options": ["It was simple", "It made a risky prediction, confirmed by Eddington's 1919 eclipse expedition, that could easily have failed", "It was old", "It agreed with Newton"], "answer": 1, "explanation": "Relativity predicted that starlight would bend near the Sun by a specific amount. Popper contrasted this with theories that seemed able to explain any outcome." },
+        { "type": "mcq", "prompt": "A well-known complication (the Duhem–Quine problem) is that…", "options": ["Experiments are never useful", "When a prediction fails, we can blame an auxiliary assumption instead of the theory, so refutation isn't clear-cut", "Theories can't be tested", "Scientists never change their minds"], "answer": 1, "explanation": "A failed prediction might mean the theory is wrong, or the instrument is faulty, or a background assumption is false. Philosophers of science like Lakatos refined Popper's view in response." }
+      ],
+      "goDeeper": { "title": "Stanford Encyclopedia of Philosophy: “Karl Popper”", "kind": "sep", "url": "https://plato.stanford.edu/entries/popper/", "note": "Popper's essay “Science: Conjectures and Refutations” is a lively short read." }
+    },
+    {
+      "id": "sci-kuhn-paradigms",
+      "title": "Kuhn and Scientific Revolutions",
+      "blurb": "Science doesn't just pile up facts — it sometimes changes its mind about everything.",
+      "intro": "Thomas Kuhn (1922–1996) was a physicist turned historian of science. His book The Structure of Scientific Revolutions (1962) argued that science isn't a steady accumulation of facts: it advances in long, stable periods punctuated by dramatic upheavals.",
+      "questions": [
+        { "type": "match", "prompt": "Match each Kuhnian term with its meaning.", "pairs": [{ "left": "Paradigm", "right": "A shared framework of theories, methods and exemplary examples" }, { "left": "Normal science", "right": "Puzzle-solving within the accepted paradigm" }, { "left": "Anomaly", "right": "An observation that doesn't fit the paradigm" }, { "left": "Scientific revolution", "right": "One paradigm replaced by another" }], "explanation": "Kuhn's use of 'paradigm' became so popular that it escaped into everyday speech, where it's often used more loosely than he intended." },
+        { "type": "order", "prompt": "Put Kuhn's cycle in order.", "items": ["Normal science within a paradigm", "Anomalies accumulate", "Crisis: confidence in the paradigm breaks down", "Revolution: a new paradigm takes over", "A new period of normal science begins"], "explanation": "Examples include the shift from Ptolemy's Earth-centred astronomy to Copernicus' Sun-centred one, and from Newtonian to Einsteinian physics." },
+        { "type": "mcq", "prompt": "How did Kuhn challenge the idea that science progresses by steadily piling up facts?", "options": ["He said science doesn't progress at all", "He showed that major advances involve changing the framework itself, not just adding to it", "He thought science was a conspiracy", "He wanted to end research"], "answer": 1, "explanation": "After a revolution, scientists may see the world differently: even the meaning of terms like 'mass' or 'planet' can change." },
+        { "type": "tf", "prompt": "Kuhn argued that scientists drop a paradigm the moment a single anomaly appears.", "answer": false, "explanation": "Anomalies are normal and are usually treated as puzzles to solve later. Only when they pile up and a credible alternative exists does a crisis lead to a revolution." },
+        { "type": "mcq", "prompt": "What worried some critics of Kuhn?", "options": ["That he made science sound irrational or merely a matter of fashion, with no clear standard for progress", "That his writing was too short", "That he denied history", "That he loved Popper"], "answer": 0, "explanation": "Kuhn insisted he wasn't a relativist: he thought later paradigms really were better at solving problems. But the debate with Popper and Lakatos about rationality in science continues." }
+      ],
+      "goDeeper": { "title": "Thomas Kuhn, The Structure of Scientific Revolutions", "kind": "book", "url": "https://plato.stanford.edu/entries/thomas-kuhn/", "note": "It's short (about 200 pages) and very readable. Start with chapters 1–4." }
+    },
+    {
+      "id": "sci-experiments-controls",
+      "title": "Experiments, Controls and Confounders",
+      "blurb": "How to find out whether something really works.",
+      "intro": "In 1747, the Scottish naval surgeon James Lind tested treatments for scurvy by giving different remedies to different sailors on the same ship. He found that those given oranges and lemons recovered. It was an early controlled experiment — and shows what good experiments need.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the purpose of a control group?", "options": ["To make the study bigger", "To show what happens without the treatment, so you have something to compare against", "To save money", "To please the funders"], "answer": 1, "explanation": "Without a control, you can't tell whether people improved because of the treatment or would have improved anyway." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Randomisation", "right": "Assigning people to groups by chance" }, { "left": "Placebo", "right": "An inactive treatment that looks like the real one" }, { "left": "Blinding", "right": "Participants (and ideally researchers) don't know who gets which treatment" }, { "left": "Confounder", "right": "A third factor that muddies the link between cause and effect" }], "explanation": "The gold standard of medical research is the randomised, double-blind, placebo-controlled trial." },
+        { "type": "mcq", "prompt": "Why do trials assign people to groups randomly?", "options": ["To make groups similar in both known and unknown ways, so differences in outcome are more likely due to the treatment", "To save time", "Because people prefer it", "To hide results"], "answer": 0, "explanation": "If doctors chose who got the new drug, they might unconsciously give it to healthier patients. Chance removes that bias." },
+        { "type": "mcq", "prompt": "A survey finds people who take vitamin X are healthier. Why doesn't this prove vitamin X works?", "options": ["Surveys are always wrong", "People who take vitamins may already be wealthier or more health-conscious: a confounder", "Vitamins don't exist", "Healthy people are lying"], "answer": 1, "explanation": "This is called self-selection. Only a controlled experiment, or very careful analysis, can separate the effect of the vitamin from the effect of who chooses to take it." },
+        { "type": "numeric", "prompt": "In a trial, 100 people got a drug and 100 got a placebo. 30 recovered on the drug and 20 on the placebo. By how many percentage points is recovery higher on the drug?", "answer": 10, "unit": "percentage points", "explanation": "30% − 20% = 10 percentage points. The placebo group's 20% shows why a control matters: many people recover without any treatment." }
+      ],
+      "goDeeper": { "title": "Ben Goldacre, Bad Science", "kind": "book", "url": "https://en.wikipedia.org/wiki/James_Lind", "note": "Great for learning how to spot weak evidence. See also Wikipedia on 'Randomized controlled trial'." }
+    },
+    {
+      "id": "sci-peer-review-replication",
+      "title": "Peer Review and the Replication Crisis",
+      "blurb": "Why even published science can be wrong — and how it fixes itself.",
+      "intro": "Scientific results are checked in several ways: peer review before publication, and replication afterwards. In the 2010s, researchers found that some well-known findings failed to replicate. That sparked reforms and a lot of debate about how science works.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is peer review?", "options": ["Friends reading your work", "Independent experts examining a paper before it's published", "A government approval", "A public vote"], "answer": 1, "explanation": "Reviewers check methods, logic and evidence, and may recommend changes or rejection. It improves papers but is far from infallible." },
+        { "type": "tf", "prompt": "If a paper passes peer review, its results must be correct.", "answer": false, "explanation": "Reviewers can miss errors or fraud, and can't rerun every experiment. Peer review is a filter, not a guarantee." },
+        { "type": "mcq", "prompt": "What is replication?", "options": ["Copying someone's text", "Independent researchers repeating a study to see whether they get the same result", "Publishing a paper twice", "Reviewing a paper"], "answer": 1, "explanation": "A finding that only one lab can reproduce is suspicious. Replication is how science builds reliable knowledge." },
+        { "type": "mcq", "prompt": "In 2015 the Open Science Collaboration tried to replicate 100 psychology studies. What did it find?", "options": ["Nearly all replicated", "Fewer than half produced statistically significant results again", "None replicated", "It couldn't try"], "answer": 1, "explanation": "The result prompted a wave of reform. Researchers debate how to interpret it, since failure to replicate doesn't automatically mean the original was wrong." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "p-hacking", "right": "Trying many analyses until something looks statistically significant" }, { "left": "Publication bias", "right": "Positive results are more likely to be published than negative ones" }, { "left": "Pre-registration", "right": "Stating hypotheses and methods publicly before collecting data" }, { "left": "Meta-analysis", "right": "Combining the results of many studies" }], "explanation": "Pre-registration makes it harder to cherry-pick results after the fact." },
+        { "type": "mcq", "prompt": "Which is the best way to describe science's relationship with error?", "options": ["Science never makes mistakes", "Science is a process in which claims are repeatedly tested and challenged, so errors can be found and corrected over time", "Science is unreliable", "Science is whatever scientists say"], "answer": 1, "explanation": "Admitting that error is normal and building habits to catch it is a strength, not a weakness." }
+      ],
+      "goDeeper": { "title": "Stuart Ritchie, Science Fictions", "kind": "book", "url": "https://en.wikipedia.org/wiki/Replication_crisis", "note": "An accessible account of how science goes wrong and how to fix it." }
+    }
+  ]
+}

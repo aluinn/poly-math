@@ -1,0 +1,64 @@
+{
+  "id": "hist-1",
+  "subject": "history",
+  "title": "Ancient & Medieval Foundations",
+  "description": "Democracy, empire, plague and the rule of law.",
+  "lessons": [
+    {
+      "id": "hist-athenian-democracy",
+      "title": "Athenian Democracy",
+      "blurb": "The first experiment in rule by the people — with big exceptions.",
+      "intro": "Around 508 BC, the Athenian reformer Cleisthenes reorganised the city's politics and put power into the hands of its citizens. The word 'democracy' comes from the Greek demos (people) and kratos (power). It was very different from modern democracy.",
+      "questions": [
+        { "type": "mcq", "prompt": "What made Athenian democracy 'direct'?", "options": ["Citizens elected representatives to vote for them", "Citizens themselves debated and voted on laws and policy in the Assembly", "A king made all decisions", "Only generals could vote"], "answer": 1, "explanation": "Instead of electing representatives, Athenians gathered, at the Pnyx hill, to vote on matters like war and taxes themselves." },
+        { "type": "mcq", "prompt": "Who counted as a citizen with political rights in classical Athens?", "options": ["Every adult living in the city", "Adult men born to Athenian parents", "Only the very rich", "Only soldiers"], "answer": 1, "explanation": "Women, enslaved people (a large share of the population) and resident foreigners (metics) were excluded. Citizens were a minority, perhaps a fifth or less of the population." },
+        { "type": "match", "prompt": "Match each Athenian institution with its role.", "pairs": [{ "left": "Ekklesia", "right": "The Assembly where citizens debated and voted" }, { "left": "Boule", "right": "A council of 500 that prepared business for the Assembly" }, { "left": "Sortition", "right": "Choosing officials by lottery" }, { "left": "Ostracism", "right": "A vote to exile a citizen for ten years" }], "explanation": "Ostracism takes its name from ostraka, the pottery fragments on which citizens scratched names." },
+        { "type": "mcq", "prompt": "Why did Athens fill many offices by lottery rather than election?", "options": ["It was cheaper", "To give every citizen an equal chance and limit the power of the wealthy and ambitious", "Because there were no candidates", "Because elections hadn't been invented"], "answer": 1, "explanation": "The Athenians saw elections as favouring the rich and well-known. Lottery treated citizens as equals; important military posts were still elected." },
+        { "type": "tf", "prompt": "Athens was a democracy by modern standards, with votes for all adults.", "answer": false, "explanation": "It was a pioneering experiment in citizen participation but excluded most of its inhabitants. Thinkers from Plato onwards also criticised it. Both facts are part of the story." }
+      ],
+      "goDeeper": { "title": "Thucydides, Pericles' Funeral Oration (History of the Peloponnesian War, 2.35–46)", "kind": "essay", "url": "https://en.wikipedia.org/wiki/Athenian_democracy", "note": "Pericles' own idealised portrait of Athens, written down by a historian who had mixed feelings." }
+    },
+    {
+      "id": "hist-rome-republic-empire",
+      "title": "From Roman Republic to Empire",
+      "blurb": "How a republic of elected leaders ended up with emperors.",
+      "intro": "Rome began as a city-state, became a republic governed by elected magistrates and a Senate, and ended up ruled by emperors. Historians still debate how and why, but the main turning points are well known.",
+      "questions": [
+        { "type": "order", "prompt": "Put these events in order.", "items": ["Traditional founding of the Roman Republic (509 BC)", "Julius Caesar crosses the Rubicon (49 BC)", "Caesar is assassinated (44 BC)", "Augustus becomes the first emperor (27 BC)", "The Western Roman Empire ends (AD 476)"], "explanation": "Crossing the Rubicon with an army was an act of civil war: generals weren't allowed to bring troops into Italy." },
+        { "type": "match", "prompt": "Match each Roman term with its meaning.", "pairs": [{ "left": "Consul", "right": "One of two chief magistrates elected each year" }, { "left": "Senate", "right": "Council of elite advisers" }, { "left": "Dictator", "right": "An emergency ruler appointed for a limited time" }, { "left": "Pax Romana", "right": "The long period of relative peace under the early Empire" }], "explanation": "Rome's two annual consuls were designed to prevent any one man gaining too much power. In the end, the system couldn't contain ambitious generals." },
+        { "type": "tf", "prompt": "Julius Caesar was the first Roman emperor.", "answer": false, "explanation": "Caesar was a dictator, murdered in 44 BC by senators fearing he'd become a king. His great-nephew and adopted heir, Octavian (Augustus), became the first emperor, cleverly claiming to have 'restored the Republic'." },
+        { "type": "mcq", "prompt": "What happened to the Roman Empire in AD 476?", "options": ["It ended completely", "The last Western emperor was deposed; the Eastern (Byzantine) Empire continued until 1453", "It moved to Egypt", "Rome became a republic again"], "answer": 1, "explanation": "'The fall of Rome' is a simplification: the western half fragmented gradually, while the eastern half, centred on Constantinople, lasted nearly another thousand years." },
+        { "type": "mcq", "prompt": "Which statement best describes how historians explain the Republic's collapse?", "options": ["There's one agreed cause", "Many factors are debated: civil wars, armies loyal to generals, inequality and political violence", "It was entirely due to one man", "It fell to an invasion"], "answer": 1, "explanation": "Historians weigh long-term strains (land, inequality, a professional army) against the choices of key individuals like Sulla, Pompey, Caesar and Augustus." }
+      ],
+      "goDeeper": { "title": "Mary Beard, SPQR: A History of Ancient Rome", "kind": "book", "url": "https://en.wikipedia.org/wiki/Roman_Republic", "note": "A lively, scholarly account of the Republic's rise and fall." }
+    },
+    {
+      "id": "hist-black-death",
+      "title": "The Black Death",
+      "blurb": "The pandemic that reshaped medieval Europe.",
+      "intro": "Between 1347 and 1351, a plague swept through Europe, killing a huge share of the population. It's among the deadliest pandemics in history, and it changed society as well as shaping demography.",
+      "questions": [
+        { "type": "mcq", "prompt": "Roughly what share of Europe's population is estimated to have died in the Black Death?", "options": ["About 1%", "About 10%", "Between a third and a half", "More than 90%"], "answer": 2, "explanation": "Estimates vary by region, but a third to a half is the common range. In many places, it took generations for populations to recover." },
+        { "type": "tf", "prompt": "People at the time knew that bacteria caused the plague.", "answer": false, "explanation": "Germ theory came centuries later. Contemporaries blamed 'bad air' (miasma), divine punishment, astrology, and, tragically, scapegoated minorities, especially Jews, who were persecuted in many places." },
+        { "type": "order", "prompt": "Put the plague's spread in order.", "items": ["Plague spreads along trade routes from Central Asia to the Black Sea", "Ships carry it to Mediterranean ports such as Messina in Sicily (1347)", "It spreads across Italy, France and Spain", "It reaches England (1348)"], "explanation": "Trade, the strength of medieval Europe's connections, was also the path the disease followed." },
+        { "type": "mcq", "prompt": "What was one economic effect on surviving workers?", "options": ["Wages fell", "Labour became scarce, so workers could demand higher wages", "No change", "Farming ended"], "answer": 1, "explanation": "With so many dead, landlords competed for workers. Authorities tried to cap wages (England's Statute of Labourers, 1351), which caused resentment." },
+        { "type": "mcq", "prompt": "The English Peasants' Revolt of 1381 was triggered by…", "options": ["A new poll tax and resentment of labour controls", "A foreign invasion", "A famine in 1380", "A religious schism"], "answer": 0, "explanation": "Rural and town workers marched on London. Historians link the revolt to the post-plague world of rising expectations and attempts to hold wages down." }
+      ],
+      "goDeeper": { "title": "Ole Benedictow, The Black Death 1346–1353: The Complete History", "kind": "book", "url": "https://en.wikipedia.org/wiki/Black_Death", "note": "For a short read, see the Wikipedia article's sections on spread and effects." }
+    },
+    {
+      "id": "hist-magna-carta",
+      "title": "Magna Carta",
+      "blurb": "The charter that said even the king is under the law.",
+      "intro": "In June 1215, at Runnymede near Windsor, rebellious English barons forced King John to agree to a charter of liberties. It was a peace treaty that failed — but its ideas lasted, and Magna Carta became a symbol of limits on arbitrary power.",
+      "questions": [
+        { "type": "mcq", "prompt": "Why was King John forced to seal Magna Carta in 1215?", "options": ["He lost a war with France and baronial anger over taxes and arbitrary rule boiled over", "He wanted to give up the throne", "The Pope ordered it", "He was a child"], "answer": 0, "explanation": "John had lost much of his French territory, demanded heavy taxes and acted arbitrarily. Barons rebelled and London opened its gates to them." },
+        { "type": "fill", "prompt": "Clause 39 says no free man shall be imprisoned except by lawful judgement of his equals or by the law of the ___.", "answer": "land", "bank": ["land", "king", "church", "sea"], "explanation": "This is the root of ideas like due process and trial by jury. In 1215, however, 'free men' was a minority; most people were unfree peasants." },
+        { "type": "mcq", "prompt": "What was the core idea of Magna Carta?", "options": ["The king is subject to the law like everyone else", "Parliament rules", "Every man can vote", "Taxes are abolished"], "answer": 0, "explanation": "This idea of limiting royal power by law, not democracy or equality, is the charter's lasting contribution." },
+        { "type": "tf", "prompt": "Magna Carta immediately created democracy in England.", "answer": false, "explanation": "It was a practical deal between the king and his barons. Pope Innocent III declared it void within weeks, and civil war followed. Later kings reissued revised versions, and over centuries it gained symbolic power." },
+        { "type": "mcq", "prompt": "How did Magna Carta influence later history?", "options": ["It was forgotten for 800 years", "It was cited in the seventeenth-century struggles between Crown and Parliament and inspired later rights documents, including the US Bill of Rights", "It created the Church of England", "It had no influence"], "answer": 1, "explanation": "Lawyers like Sir Edward Coke made it a symbol of ancient English liberties. Historians note that the later myth is bigger than the 1215 reality, though myths have real power." }
+      ],
+      "goDeeper": { "title": "British Library: “Magna Carta”", "kind": "other", "url": "https://www.bl.uk/magna-carta", "note": "Includes a translation of the original clauses." }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sci-2",
+  "subject": "science",
+  "title": "Big Ideas in Science",
+  "description": "Four ideas that changed how we understand the world, and how they won acceptance.",
+  "lessons": [
+    {
+      "id": "sci-evolution",
+      "title": "Evolution by Natural Selection",
+      "blurb": "Darwin's simple, powerful idea.",
+      "intro": "In 1859, Charles Darwin published On the Origin of Species, arguing that living things share common ancestors and change over generations through natural selection. Alfred Russel Wallace had independently reached a similar idea, and the two were jointly announced in 1858.",
+      "questions": [
+        { "type": "order", "prompt": "Put the logic of natural selection in order.", "items": ["Individuals in a population vary", "Some of that variation is inherited by offspring", "More offspring are born than can survive, so there is competition", "Individuals with helpful traits tend to leave more offspring", "Over generations those traits become more common"], "explanation": "The process needs no foresight or plan. Variation, inheritance and differential survival together are enough." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Variation", "right": "Individuals in a population differ from one another" }, { "left": "Heredity", "right": "Traits can be passed on to offspring" }, { "left": "Natural selection", "right": "Some variants survive and reproduce more than others" }, { "left": "Adaptation", "right": "A trait that helps an organism survive and reproduce in its environment" }], "explanation": "Darwin didn't know about genes: Mendel's work on heredity was largely overlooked until around 1900, and genetics was merged with natural selection in the 1930s–40s." },
+        { "type": "tf", "prompt": "Darwin proposed that individuals change during their lives to meet their needs and pass those changes on.", "answer": false, "explanation": "That was Lamarck's earlier idea. In Darwin's account, individuals don't change themselves; the population changes as better-suited variants leave more descendants." },
+        { "type": "mcq", "prompt": "In 'survival of the fittest', 'fittest' means…", "options": ["The strongest or most athletic", "Best suited to its environment, in terms of leaving surviving offspring", "The biggest", "The most intelligent"], "answer": 1, "explanation": "The phrase was coined by Herbert Spencer, not Darwin. 'Fit' here means 'fitting the environment', and it's measured by reproductive success." },
+        { "type": "mcq", "prompt": "Which is an example of natural selection observed in action today?", "options": ["Bacteria evolving resistance to antibiotics", "A giraffe stretching its neck", "A person growing taller by exercising", "A tree losing its leaves in autumn"], "answer": 0, "explanation": "When antibiotics kill most bacteria, rare resistant ones survive and multiply. Over generations resistance spreads. It's why doctors urge finishing prescribed courses." },
+        { "type": "mcq", "prompt": "What does 'theory' mean in science, as in 'the theory of evolution'?", "options": ["A guess", "A well-supported explanation that ties together many observations and has survived testing", "Something unproven", "An opinion"], "answer": 1, "explanation": "In everyday speech 'theory' means a hunch; in science it's among the most robust kinds of knowledge, as with the theory of gravity or germ theory." }
+      ],
+      "goDeeper": { "title": "Charles Darwin, On the Origin of Species (1859)", "kind": "book", "url": "https://plato.stanford.edu/entries/origin-species/", "note": "Chapter 4 ('Natural Selection') is the heart of the book. Free online at Darwin Online." }
+    },
+    {
+      "id": "sci-germ-theory",
+      "title": "Germ Theory of Disease",
+      "blurb": "How we discovered that tiny living things cause disease.",
+      "intro": "For centuries, many people thought diseases like cholera spread through 'miasma', foul air from rotting matter. In the 1800s, a series of investigations built a very different picture, with microbes as the cause. The change did not happen overnight.",
+      "questions": [
+        { "type": "mcq", "prompt": "What was the 'miasma' theory?", "options": ["Disease is caused by bad air from decaying matter", "Disease is caused by bacteria", "Disease is caused by planets", "Disease is caused by poverty"], "answer": 0, "explanation": "Miasma theory wasn't foolish: it led to cleaner streets and sewers that did help. But it misidentified the cause." },
+        { "type": "match", "prompt": "Match each figure with their contribution.", "pairs": [{ "left": "John Snow", "right": "Traced the 1854 London cholera outbreak to a water pump" }, { "left": "Ignaz Semmelweis", "right": "Showed in 1847 that doctors washing their hands cut deaths in maternity wards" }, { "left": "Louis Pasteur", "right": "Showed microbes cause fermentation and disease; disproved spontaneous generation" }, { "left": "Robert Koch", "right": "Identified the bacteria behind anthrax, TB and cholera, and set criteria for proof" }], "explanation": "Joseph Lister then applied the ideas to surgery in the 1860s, using carbolic acid as an antiseptic." },
+        { "type": "mcq", "prompt": "What kind of evidence did John Snow use in 1854?", "options": ["A microscope image of the bacteria", "A map and records of where victims lived and drank water", "A laboratory vaccine", "A religious text"], "answer": 1, "explanation": "Snow plotted cases and found them clustered around the Broad Street pump. He made a powerful case with data, years before cholera bacteria were identified (Koch, 1883)." },
+        { "type": "tf", "prompt": "Semmelweis's findings were immediately accepted by doctors.", "answer": false, "explanation": "Many doctors rejected them, partly because they implied doctors were carrying death on their own hands, and he lacked a theory of why it worked. He died in 1865, largely unrecognised." },
+        { "type": "mcq", "prompt": "What does this story show about how scientific ideas win acceptance?", "options": ["Good evidence is always accepted at once", "Acceptance depends on evidence, but also on explanations, social context and willingness to change established ideas", "Scientists never resist new ideas", "Evidence doesn't matter"], "answer": 1, "explanation": "It's a classic example for historians and philosophers of science: it took a convincing mechanism, repeated evidence and a new generation of researchers." }
+      ],
+      "goDeeper": { "title": "Steven Johnson, The Ghost Map", "kind": "book", "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak", "note": "A gripping retelling of John Snow's detective work." }
+    },
+    {
+      "id": "sci-copernicus",
+      "title": "The Copernican Revolution",
+      "blurb": "Moving the Earth from the centre of the universe.",
+      "intro": "For nearly 1,500 years, the dominant model of the heavens, from Ptolemy, put the Earth at the centre. In 1543 Nicolaus Copernicus proposed that the Sun was at the centre instead. It took more than a century of evidence and argument for the new view to win.",
+      "questions": [
+        { "type": "match", "prompt": "Match each figure with their idea.", "pairs": [{ "left": "Ptolemy", "right": "Earth at the centre, planets moving on circles within circles (epicycles)" }, { "left": "Copernicus", "right": "Sun at the centre, Earth a moving planet (1543)" }, { "left": "Kepler", "right": "Planets move in ellipses, not circles" }, { "left": "Galileo", "right": "Telescope observations (1610) supporting the Sun-centred view" }], "explanation": "Galileo saw moons orbiting Jupiter (not everything circles the Earth) and the phases of Venus (which fit a Sun-centred system)." },
+        { "type": "mcq", "prompt": "What was the title of Copernicus's book, published in 1543?", "options": ["De revolutionibus orbium coelestium", "Principia Mathematica", "The Starry Messenger", "Almagest"], "answer": 0, "explanation": "'On the Revolutions of the Heavenly Spheres'. The word 'revolution' in the sense of a radical change gradually derives from this kind of usage." },
+        { "type": "tf", "prompt": "Copernicus's model was immediately far more accurate than Ptolemy's at predicting planetary positions.", "answer": false, "explanation": "Copernicus still used circles, so he also needed epicycles; the predictions weren't dramatically better. Its appeal lay in elegance and explaining why the planets behave as they do. Accuracy gains came later, with Kepler." },
+        { "type": "mcq", "prompt": "What did Kepler's discovery of elliptical orbits (published in 1609) achieve?", "options": ["It removed the need for epicycles and fitted observations far more precisely", "It restored the Earth-centred model", "It disproved the telescope", "It had no effect"], "answer": 0, "explanation": "Kepler used Tycho Brahe's careful observations. His laws were later explained by Newton's theory of gravitation (1687)." },
+        { "type": "mcq", "prompt": "What happened to Galileo in 1633?", "options": ["He was celebrated by the Church", "The Roman Inquisition found him guilty of suspected heresy and sentenced him to house arrest", "He was executed", "He moved to America"], "answer": 1, "explanation": "The story is often oversimplified: it involved Church politics, Galileo's combative style and arguments about how to read scripture, as well as astronomy." }
+      ],
+      "goDeeper": { "title": "Thomas Kuhn, The Copernican Revolution (1957)", "kind": "book", "url": "https://plato.stanford.edu/entries/copernicus/", "note": "Kuhn's first book — written before Structure — and a clear account of how the old picture gave way." }
+    },
+    {
+      "id": "sci-plate-tectonics",
+      "title": "Continental Drift to Plate Tectonics",
+      "blurb": "A theory ridiculed for decades, then accepted.",
+      "intro": "In 1912, the German meteorologist Alfred Wegener proposed that continents slowly drift across the Earth. Most geologists rejected the idea for decades. By the late 1960s, a reworked version — plate tectonics — became the foundation of modern geology.",
+      "questions": [
+        { "type": "mcq", "prompt": "What evidence did Wegener give for continental drift?", "options": ["Matching coastlines, identical fossils and similar rock formations on different continents", "Satellite images", "Earthquake recordings only", "Ancient maps"], "answer": 0, "explanation": "For example, fossils of the freshwater reptile Mesosaurus are found in both South America and Africa." },
+        { "type": "mcq", "prompt": "Why did most geologists reject Wegener's idea at first?", "options": ["He was a foreigner", "He couldn't explain a convincing mechanism for how continents could move", "There was no evidence at all", "They hadn't heard of it"], "answer": 1, "explanation": "Wegener suggested forces that critics showed were too weak. Without a mechanism, many preferred alternatives, such as sunken 'land bridges'." },
+        { "type": "order", "prompt": "Put the path to acceptance in order.", "items": ["Wegener proposes continental drift (1912)", "Mapping reveals mid-ocean ridges (1950s)", "Harry Hess proposes seafloor spreading (early 1960s)", "Magnetic stripes on the seafloor match the spreading idea (1963)", "Plate tectonics is widely accepted (late 1960s)"], "explanation": "New kinds of evidence, much of it from Cold War-era ocean research, supplied the missing mechanism." },
+        { "type": "tf", "prompt": "Wegener lived to see his idea accepted.", "answer": false, "explanation": "Wegener died in 1930 on an expedition to Greenland. His ideas were vindicated decades later in a changed form." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Mid-ocean ridge", "right": "An undersea mountain chain where new crust forms" }, { "left": "Seafloor spreading", "right": "New crust forms at ridges and moves outward" }, { "left": "Subduction", "right": "One plate sinks beneath another" }, { "left": "Tectonic plate", "right": "A large moving slab of Earth's outer shell" }], "explanation": "Earthquakes and volcanoes cluster at plate boundaries, which is now a basic way of understanding them." }
+      ],
+      "goDeeper": { "title": "Naomi Oreskes, Plate Tectonics: An Insider's History of the Modern Theory of the Earth", "kind": "book", "url": "https://en.wikipedia.org/wiki/Alfred_Wegener", "note": "A historian of science explains why geologists were so slow to accept drift, an excellent case study for Kuhn and Popper." }
+    }
+  ]
+}
