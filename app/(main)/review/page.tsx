@@ -78,7 +78,7 @@ export default function ReviewPage() {
 
   return (
     <div className="mx-auto max-w-xl" style={{ ["--accent" as string]: AMBER }}>
-      <header className="pt-safe pb-6 pt-6">
+      <header className="pb-6 pt-6 lg:pt-10">
         <h1 className="font-serif text-3xl font-bold">Daily Review</h1>
         <p className="text-muted">Questions you missed come back on a schedule, spaced further apart each time you get them right.</p>
       </header>

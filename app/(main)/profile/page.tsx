@@ -24,7 +24,7 @@ export default function ProfilePage() {
 
   return (
     <div>
-      <header className="pb-6 pt-6">
+      <header className="pb-6 pt-6 lg:pt-10">
         <h1 className="font-serif text-3xl font-bold">Your profile</h1>
         <p className="text-muted">{completed === 0 ? "Finish a lesson to start filling in your map." : "How your education is shaping up."}</p>
       </header>

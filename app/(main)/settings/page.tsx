@@ -67,7 +67,7 @@ export default function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-xl" style={{ ["--accent" as string]: "#a78bfa" }}>
-      <header className="pb-4 pt-6">
+      <header className="pb-4 pt-6 lg:pt-10">
         <h1 className="font-serif text-3xl font-bold">Settings</h1>
       </header>
 
