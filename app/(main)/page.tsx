@@ -28,7 +28,7 @@ export default function HomePage() {
 
   return (
     <div style={{ ["--accent" as string]: subject.color }}>
-      <div className="sticky top-0 z-20 -mx-4 bg-bg/95 px-4 pt-safe backdrop-blur">
+      <div className="sticky top-[env(safe-area-inset-top)] z-20 -mx-4 bg-bg/95 px-4 backdrop-blur">
         <StatsBar />
         <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-3">
           {SUBJECTS.map((s) => {

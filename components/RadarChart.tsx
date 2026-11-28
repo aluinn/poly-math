@@ -60,6 +60,9 @@ export function RadarChart({ data }: { data: RadarPoint[] }) {
             <text x={x} y={y + 14} fontSize={10.5} fontWeight={700} fill="var(--muted)">
               {d.label}
             </text>
+            <text x={x} y={y + 26} fontSize={10.5} fontWeight={800} fill={d.value > 0 ? d.color : "var(--muted)"}>
+              {Math.round(d.value * 100)}%
+            </text>
           </g>
         );
       })}

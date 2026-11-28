@@ -155,7 +155,7 @@ export default function SettingsPage() {
               onChange={(e) => setPaste(e.target.value)}
               placeholder="Paste a backup here…"
               rows={4}
-              className="w-full rounded-xl border-2 border-line bg-surface2 p-3 font-mono text-xs outline-none focus:border-[#a78bfa]"
+              className="w-full rounded-xl border-2 border-line bg-surface2 p-3 font-mono text-base outline-none focus:border-[#a78bfa]"
             />
             <button type="button" className="btn btn-primary w-full" disabled={!paste.trim()} onClick={() => doImport(paste)}>
               Restore from pasted backup
