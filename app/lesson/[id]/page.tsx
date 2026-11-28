@@ -5,7 +5,6 @@ import { LessonPlayer } from "@/components/LessonPlayer";
 export function generateStaticParams() {
   return allLessonIds().map((id) => ({ id }));
 }
-export const dynamicParams = false;
 
 export default async function LessonPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

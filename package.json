@@ -4,14 +4,13 @@
   "private": true,
   "scripts": {
     "content": "node scripts/build-content.mjs",
-    "predev": "node scripts/build-content.mjs",
-    "dev": "next dev",
+    "dev": "node scripts/dev.mjs",
     "prebuild": "node scripts/build-content.mjs",
     "build": "next build",
     "start": "next start",
     "icons": "node scripts/make-icons.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/logic.test.ts"
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",

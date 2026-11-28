@@ -1,0 +1,64 @@
+{
+  "id": "lit-2",
+  "subject": "literature",
+  "title": "Classics",
+  "description": "Four great works: an epic, a tragedy, a comedy of manners and a warning.",
+  "lessons": [
+    {
+      "id": "lit-odyssey",
+      "title": "Homer's Odyssey",
+      "blurb": "The long way home.",
+      "intro": "The Odyssey, attributed to the ancient Greek poet Homer, probably composed around the 8th century BC, tells of Odysseus, king of Ithaca. After ten years fighting at Troy, he takes another ten years to get home. It began as oral poetry, performed aloud long before it was written down.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the Odyssey about?", "options": ["The siege of Troy", "Odysseus's long journey home after the Trojan War, and his reunion with his family", "The founding of Rome", "A war between gods"], "answer": 1, "explanation": "The Iliad covers a few weeks near the end of the Trojan War; the Odyssey follows its aftermath. The title gave us the word 'odyssey' for a long, eventful journey." },
+        { "type": "match", "prompt": "Match each character with their role.", "pairs": [{ "left": "Penelope", "right": "Odysseus's wife, who holds off the suitors with cunning" }, { "left": "Telemachus", "right": "Their son, who goes searching for news of his father" }, { "left": "Polyphemus", "right": "The Cyclops whom Odysseus blinds" }, { "left": "Circe", "right": "An enchantress who turns men into pigs" }], "explanation": "Penelope's famous trick: she said she would choose a husband when she finished weaving a shroud, then secretly unpicked it each night." },
+        { "type": "fill", "prompt": "To escape Polyphemus, Odysseus tells him his name is “___”.", "answer": "Nobody", "bank": ["Nobody", "Zeus", "Hermes", "Ajax"], "accept": ["No one", "Noman", "Outis"], "explanation": "When Polyphemus cries that 'Nobody' has blinded him, his neighbours don't help. It's a pun on the Greek 'outis'. Odysseus is famous for cunning (metis), not just strength." },
+        { "type": "mcq", "prompt": "What is 'xenia' (guest-friendship), a central value in the poem?", "options": ["The duty to welcome and protect guests and strangers", "A type of war", "A sea god", "A weaving technique"], "answer": 0, "explanation": "Xenia is a test of character: the Phaeacians honour it, while Polyphemus and Penelope's suitors violate it and are punished." },
+        { "type": "mcq", "prompt": "Homer's repeated phrases, like 'wine-dark sea' and 'rosy-fingered dawn', are called…", "options": ["Epithets: stock descriptions that help oral poets compose and listeners remember", "Plot twists", "Allegories", "Dramatic irony"], "answer": 0, "explanation": "Scholars such as Milman Parry argued in the 1930s that such formulas show the poems grew out of an oral tradition." }
+      ],
+      "goDeeper": { "title": "Emily Wilson's translation of The Odyssey (2017)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Odyssey", "note": "The first major English translation by a woman: clear, fast and faithful. Try Book 9, the Cyclops." }
+    },
+    {
+      "id": "lit-hamlet",
+      "title": "Shakespeare's Hamlet",
+      "blurb": "To act, or not to act?",
+      "intro": "Hamlet, written around 1599–1601, is set at the Danish court of Elsinore. The young prince is told by his father's ghost that he was murdered by Hamlet's uncle Claudius, who has taken both the crown and Hamlet's mother. It's one of the most analysed plays ever written.",
+      "questions": [
+        { "type": "order", "prompt": "Put the main events in order.", "items": ["The Ghost tells Hamlet that Claudius murdered his father", "Hamlet pretends to be mad", "A play-within-a-play, “The Mousetrap”, is staged to test Claudius's guilt", "Hamlet kills Polonius by mistake", "The final duel with Laertes, in which most main characters die"], "explanation": "Hamlet is a revenge tragedy, a popular genre in Shakespeare's day, but one that spends far more time on thinking than on killing." },
+        { "type": "match", "prompt": "Match each character with their role.", "pairs": [{ "left": "Claudius", "right": "Hamlet's uncle, now king, who killed Hamlet's father" }, { "left": "Gertrude", "right": "Hamlet's mother, who marries Claudius" }, { "left": "Ophelia", "right": "Polonius's daughter, loved by Hamlet" }, { "left": "Laertes", "right": "Ophelia's brother, who also seeks revenge" }], "explanation": "Laertes acts decisively where Hamlet hesitates, a deliberate contrast." },
+        { "type": "mcq", "prompt": "Why does Hamlet delay taking revenge? Which statement is most accurate?", "options": ["Everyone agrees it's because he is a coward", "Critics have debated it for centuries: moral doubt, uncertainty about the Ghost, grief and over-thinking are among the proposed explanations", "He forgot", "The play doesn't mention it"], "answer": 1, "explanation": "Part of Hamlet's power is that it doesn't give one answer. Great literature often invites many readings." },
+        { "type": "fill", "prompt": "“To be, or not to be, that is the ___.”", "answer": "question", "bank": ["question", "answer", "problem", "reason"], "explanation": "Hamlet's most famous soliloquy considers whether life is worth living, given the fear of what comes after death." },
+        { "type": "mcq", "prompt": "What is a soliloquy?", "options": ["A speech by a character alone on stage, revealing their thoughts to the audience", "A conversation between two people", "A stage direction", "A final bow"], "answer": 0, "explanation": "Soliloquies give us access to Hamlet's mind. They are among theatre's earliest deep portraits of inner life." }
+      ],
+      "goDeeper": { "title": "Shakespeare, Hamlet (read or watch a production)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Hamlet", "note": "Try the National Theatre or Royal Shakespeare Company recordings — plays are written to be performed." }
+    },
+    {
+      "id": "lit-austen-pride-prejudice",
+      "title": "Austen's Pride and Prejudice",
+      "blurb": "Wit, money and marriage in Regency England.",
+      "intro": "Jane Austen (1775–1817) published Pride and Prejudice in 1813. On the surface, it's a love story. But it's also a sharp, funny study of class, money and the limited options open to women. Austen's chief weapon is irony.",
+      "questions": [
+        { "type": "fill", "prompt": "“It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a ___.”", "answer": "wife", "bank": ["wife", "fortune", "home", "friend"], "explanation": "One of the most famous opening lines in English. It's ironic: it sounds like a universal truth but is really what marriage-minded mothers believe." },
+        { "type": "match", "prompt": "Match each character with their description.", "pairs": [{ "left": "Elizabeth Bennet", "right": "A witty, independent-minded heroine" }, { "left": "Mr Darcy", "right": "A wealthy, proud man who must learn to overcome his pride" }, { "left": "Mrs Bennet", "right": "A mother determined to marry off her five daughters" }, { "left": "Mr Wickham", "right": "A charming officer who is not what he seems" }], "explanation": "The title's 'pride' and 'prejudice' apply to both Darcy and Elizabeth, as each misjudges the other." },
+        { "type": "mcq", "prompt": "What is 'free indirect discourse', which Austen uses to great effect?", "options": ["The narrator slips into a character's thoughts without quotation marks or 'she thought'", "A conversation in a play", "A letter", "A footnote"], "answer": 0, "explanation": "It lets the narrator's voice blend with a character's, which is ideal for irony: we hear the character's view and the narrator's gentle comment together." },
+        { "type": "tf", "prompt": "Austen's novels were first published under her own name.", "answer": false, "explanation": "They appeared anonymously ('By the Author of Sense and Sensibility'). Her name became public only after her death." },
+        { "type": "mcq", "prompt": "Why does marriage matter so much in the novel?", "options": ["Because everyone is romantic", "Because the Bennet daughters can't inherit the family estate and women had few ways of supporting themselves, so marriage meant economic survival", "Because it's the law", "It doesn't matter"], "answer": 1, "explanation": "The estate is 'entailed' to a male cousin, Mr Collins. Charlotte Lucas's pragmatic marriage to him highlights the stakes." }
+      ],
+      "goDeeper": { "title": "Jane Austen, Pride and Prejudice (1813)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice", "note": "Free on Project Gutenberg. Read the first chapter aloud to hear the irony." }
+    },
+    {
+      "id": "lit-orwell-1984",
+      "title": "Orwell's Nineteen Eighty-Four",
+      "blurb": "A warning about power, truth and language.",
+      "intro": "George Orwell (the pen name of Eric Blair) published Nineteen Eighty-Four in 1949. It depicts Oceania, a totalitarian state ruled by 'the Party' and its figurehead Big Brother, where the government watches everyone and controls even the past. Words from the book, like 'Orwellian', are still used today.",
+      "questions": [
+        { "type": "match", "prompt": "Match each term from the novel with its meaning.", "pairs": [{ "left": "Big Brother", "right": "The Party's watchful leader figure" }, { "left": "Newspeak", "right": "A language designed to narrow the range of thought" }, { "left": "Doublethink", "right": "Holding two contradictory beliefs and accepting both" }, { "left": "Thought Police", "right": "Secret police who punish 'thoughtcrime'" }], "explanation": "Newspeak shrinks vocabulary so that rebellious ideas can't even be expressed, which is Orwell's insight about the link between language and thought." },
+        { "type": "mcq", "prompt": "What is Winston Smith's job?", "options": ["Soldier", "Rewriting past newspaper articles and records at the Ministry of Truth", "Teacher", "Farmer"], "answer": 1, "explanation": "The Party's slogan: 'Who controls the past controls the future; who controls the present controls the past.' Winston alters records to fit the Party's current line." },
+        { "type": "mcq", "prompt": "Which of these is a slogan of the Party?", "options": ["Liberty, Equality, Fraternity", "War Is Peace, Freedom Is Slavery, Ignorance Is Strength", "Life, Liberty, Happiness", "Workers of the World, Unite"], "answer": 1, "explanation": "The slogans are examples of doublethink: statements that say the opposite of what they mean." },
+        { "type": "tf", "prompt": "Orwell intended the book as a prediction that this exact society would arrive.", "answer": false, "explanation": "Orwell said it was a warning about where certain tendencies, such as totalitarianism, could lead if unchecked, not a forecast." },
+        { "type": "mcq", "prompt": "Why have people across the political spectrum claimed Orwell?", "options": ["He wrote about only one political party", "He criticised totalitarianism, surveillance, propaganda and the abuse of language, concerns shared by many different viewpoints", "He never wrote about politics", "He supported all governments"], "answer": 1, "explanation": "Orwell described himself as a democratic socialist who opposed Stalinism, and his warnings about propaganda and truth are invoked by people of very different politics." }
+      ],
+      "goDeeper": { "title": "George Orwell, “Politics and the English Language” (1946)", "kind": "essay", "url": "https://en.wikipedia.org/wiki/Politics_and_the_English_Language", "note": "A short essay, and the best companion to Newspeak: how vague, dishonest language corrupts thought." }
+    }
+  ]
+}

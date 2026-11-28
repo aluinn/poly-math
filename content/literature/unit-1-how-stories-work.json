@@ -1,0 +1,64 @@
+{
+  "id": "lit-1",
+  "subject": "literature",
+  "title": "How Stories Work",
+  "description": "Voice, plot, imagery and irony: the tools writers use.",
+  "lessons": [
+    {
+      "id": "lit-narrative-voice",
+      "title": "Who Is Telling the Story?",
+      "blurb": "Narrators, viewpoints and the ones we shouldn't trust.",
+      "intro": "Every story has a narrator, the voice that tells it. Who that voice is, what it knows and whether it's honest changes everything about how we read. The narrator is never simply the author.",
+      "questions": [
+        { "type": "match", "prompt": "Match each narrative viewpoint with its description.", "pairs": [{ "left": "First person", "right": "A character tells the story using 'I'" }, { "left": "Third-person limited", "right": "An outside narrator who sees through one character's mind" }, { "left": "Omniscient", "right": "A narrator who knows all characters' thoughts" }, { "left": "Unreliable narrator", "right": "A narrator whose account we have reason to doubt" }], "explanation": "'Omniscient' means all-knowing. Many novels mix modes, and writers often switch viewpoint on purpose." },
+        { "type": "mcq", "prompt": "Why might an author choose an unreliable narrator?", "options": ["By accident", "To create a gap between what the narrator says and what the reader can infer, producing irony, tension or insight", "To save words", "Because it's easier"], "answer": 1, "explanation": "In Ishiguro's The Remains of the Day, the butler Stevens tells us one story while his words reveal another. Readers become detectives." },
+        { "type": "tf", "prompt": "The narrator of a novel is always the same person as the author.", "answer": false, "explanation": "The narrator is a voice the author creates, whether a character, a persona or an invented storyteller. Confusing the two is a classic reading mistake." },
+        { "type": "mcq", "prompt": "Which novel is narrated in the first person by Nick Carraway, a minor character who observes the protagonist?", "options": ["The Great Gatsby", "Pride and Prejudice", "Nineteen Eighty-Four", "Hamlet"], "answer": 0, "explanation": "Nick tells us Gatsby's story, claiming to be 'inclined to reserve all judgements', yet he clearly has opinions. His reliability is part of what readers discuss." },
+        { "type": "mcq", "prompt": "What is a main effect of third-person limited narration?", "options": ["We know everything about everyone", "We experience events close to one character, knowing only what they know", "We never see any character's thoughts", "The story has no narrator"], "answer": 1, "explanation": "It creates intimacy and can generate suspense, since we're limited to one person's point of view and may misjudge others." }
+      ],
+      "goDeeper": { "title": "Wayne C. Booth, The Rhetoric of Fiction (on the unreliable narrator)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Unreliable_narrator", "note": "Booth coined 'unreliable narrator' in 1961. Try it on a novel you already love." }
+    },
+    {
+      "id": "lit-plot-structure",
+      "title": "Plot and Structure",
+      "blurb": "How stories are built from beginning to end.",
+      "intro": "In the Poetics (c. 335 BC), Aristotle analysed tragedy and said a good plot should have a beginning, middle and end, linked by cause and effect. Later critics, such as the German novelist Gustav Freytag, mapped common patterns.",
+      "questions": [
+        { "type": "order", "prompt": "Put the parts of Freytag's 'pyramid' in order.", "items": ["Exposition: setting and characters are introduced", "Rising action: complications build", "Climax: the turning point of greatest tension", "Falling action: consequences unfold", "Resolution (dénouement): loose ends are tied up"], "explanation": "Freytag developed this from studying classical and Shakespearean drama in the 1860s. It's a useful model, not a rulebook." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Exposition", "right": "Background information that sets up the story" }, { "left": "Climax", "right": "The moment of highest tension and turning point" }, { "left": "Peripeteia", "right": "A sudden reversal of fortune" }, { "left": "Anagnorisis", "right": "A moment of recognition or discovery" }], "explanation": "Aristotle singled out these last two as the best moments in tragedy, as when Oedipus realises who he really is." },
+        { "type": "mcq", "prompt": "What does 'in medias res' mean?", "options": ["At the very end", "Starting in the middle of the action", "With a long description", "In a single sentence"], "answer": 1, "explanation": "Latin for 'into the middle of things'. Homer's epics begin this way, and it's a common technique for grabbing attention and filling in background later." },
+        { "type": "tf", "prompt": "Every story follows the same five-part pyramid.", "answer": false, "explanation": "Many stories (episodic, experimental or from non-Western traditions) are built differently. The pyramid describes a pattern, not a law." },
+        { "type": "mcq", "prompt": "'Chekhov's gun' is the principle that…", "options": ["Every story needs a weapon", "Details introduced in a story should matter later; nothing should be there for no reason", "Plays must be short", "Endings must be happy"], "answer": 1, "explanation": "Associated with the Russian playwright Anton Chekhov: if there's a rifle on the wall in act one, it should go off by act three." }
+      ],
+      "goDeeper": { "title": "Aristotle, Poetics", "kind": "book", "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)", "note": "It's very short, and the foundation of Western thinking about plot." }
+    },
+    {
+      "id": "lit-metaphor-symbol",
+      "title": "Metaphor, Symbol and Allegory",
+      "blurb": "Saying one thing and meaning more.",
+      "intro": "Writers often say one thing to suggest another. Figures of speech like metaphor and simile, and larger patterns like symbol and allegory, let a text carry layers of meaning beyond the literal.",
+      "questions": [
+        { "type": "match", "prompt": "Match each term with an example or description.", "pairs": [{ "left": "Simile", "right": "“As cold as ice” — comparison using like or as" }, { "left": "Metaphor", "right": "“Life is a journey” — one thing is said to be another" }, { "left": "Symbol", "right": "An object that represents a larger idea, like Gatsby's green light" }, { "left": "Allegory", "right": "A story whose characters and events stand for ideas or real events" }], "explanation": "A metaphor makes the comparison directly; a simile signals it with 'like' or 'as'." },
+        { "type": "mcq", "prompt": "George Orwell's Animal Farm (1945) is best described as…", "options": ["A children's story about farming", "An allegory of the Russian Revolution and Stalinism", "A history of agriculture", "A love story"], "answer": 1, "explanation": "Napoleon the pig is often read as Stalin, and Snowball as Trotsky. Orwell subtitled it 'A Fairy Story'. It works as a story and as a political allegory." },
+        { "type": "tf", "prompt": "A literary symbol can only mean one thing.", "answer": false, "explanation": "Good symbols are rich and open to interpretation. A green light might stand for hope, money or the unreachable past — and critics argue about it." },
+        { "type": "mcq", "prompt": "What is imagery in literature?", "options": ["Pictures in a book", "Language that appeals to the senses to create vivid impressions", "A type of rhyme", "The title"], "answer": 1, "explanation": "Imagery can evoke sight, sound, smell, taste and touch. Poets like Keats are famous for rich sensory imagery." },
+        { "type": "mcq", "prompt": "“The leg of the table” is an example of…", "options": ["A dead metaphor: so common we no longer notice it's figurative", "A simile", "An allegory", "A plot twist"], "answer": 0, "explanation": "Language is full of fossilised metaphors (the 'foot' of a hill, 'grasping' an idea). Writers can revive them by taking them literally." }
+      ],
+      "goDeeper": { "title": "George Lakoff and Mark Johnson, Metaphors We Live By", "kind": "book", "url": "https://en.wikipedia.org/wiki/Metaphors_We_Live_By", "note": "Argues metaphor isn't decoration: we think through it." }
+    },
+    {
+      "id": "lit-irony",
+      "title": "Irony",
+      "blurb": "When what's said, expected or known isn't what's meant.",
+      "intro": "Irony is the gap between appearance and reality: between what is said and what is meant, or between what's expected and what happens. It's one of literature's richest tools, and rather different from the way the word is often used in conversation.",
+      "questions": [
+        { "type": "match", "prompt": "Match each type of irony with its description.", "pairs": [{ "left": "Verbal irony", "right": "Saying the opposite of what you mean" }, { "left": "Situational irony", "right": "An outcome that's the opposite of what was expected" }, { "left": "Dramatic irony", "right": "The audience knows something the characters don't" }, { "left": "Sarcasm", "right": "Irony used to mock or wound" }], "explanation": "Sarcasm is a sharp, targeted form of verbal irony." },
+        { "type": "mcq", "prompt": "In Sophocles' Oedipus Rex, Oedipus vows to find the killer of the old king — who is, unknown to him, himself. What type of irony is this?", "options": ["Dramatic irony", "Sarcasm", "Verbal irony", "No irony"], "answer": 0, "explanation": "The Athenian audience knew the myth, so every confident speech by Oedipus is loaded with tragic meaning." },
+        { "type": "mcq", "prompt": "In O. Henry's 'The Gift of the Magi' (1905), Della sells her hair to buy Jim a watch chain, while Jim sells his watch to buy her combs. This is…", "options": ["Situational irony", "Verbal irony", "A simile", "Exposition"], "answer": 0, "explanation": "Each sacrifices the thing that would have made the other's gift useful: a touching twist where what happens is the opposite of what each intended." },
+        { "type": "tf", "prompt": "Dramatic irony requires that the characters know the secret.", "answer": false, "explanation": "It's the reverse: the audience knows, and the characters don't. In Romeo and Juliet, we know Juliet is only sleeping when Romeo finds her." },
+        { "type": "mcq", "prompt": "Why do writers use irony?", "options": ["To confuse readers", "To add layers of meaning and invite readers to notice what isn't said", "To fill space", "To hide the plot"], "answer": 1, "explanation": "Irony makes readers active participants. You have to read between the lines to catch it." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Irony” (literary irony and types)", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Irony", "note": "Then try reading Jonathan Swift's A Modest Proposal (1729), a masterpiece of sustained irony." }
+    }
+  ]
+}
