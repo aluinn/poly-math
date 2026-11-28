@@ -1,0 +1,64 @@
+{
+  "id": "econ-2",
+  "subject": "economics",
+  "title": "Money & Strategy",
+  "description": "Inflation, central banks, game theory and trade.",
+  "lessons": [
+    {
+      "id": "econ-inflation",
+      "title": "Inflation",
+      "blurb": "Why your money buys less over time.",
+      "intro": "Inflation is a general rise in prices across the economy. It's usually measured by the CPI (Consumer Prices Index), which tracks the cost of a typical basket of goods and services. In the UK, inflation peaked at 11.1% in October 2022.",
+      "questions": [
+        { "type": "mcq", "prompt": "Inflation falls from 8% to 4%. What has happened to prices?", "options": ["They have fallen", "They are still rising, but more slowly", "They have stopped rising", "They have returned to normal"], "answer": 1, "explanation": "Inflation is the rate at which prices rise. Falling inflation is 'disinflation': prices still go up, just more slowly. Actual falling prices are 'deflation'." },
+        { "type": "numeric", "prompt": "A basket of goods costs £200. With 5% inflation, how much does it cost a year later, in £?", "answer": 210, "unit": "£", "explanation": "5% of £200 is £10, so the basket costs £210." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "CPI", "right": "An index tracking the price of a typical basket of goods" }, { "left": "Deflation", "right": "A general fall in prices" }, { "left": "Nominal wage", "right": "Pay in current money terms" }, { "left": "Real wage", "right": "Pay adjusted for inflation: what it can actually buy" }], "explanation": "If your pay rises 3% but prices rise 5%, your nominal wage went up but your real wage fell." },
+        { "type": "numeric", "prompt": "Your wage rises 3% while inflation is 5%. Roughly, what is the change in your real wage (in %)?", "answer": -2, "tolerance": 0.3, "unit": "%", "explanation": "Real change is about 3 − 5 = −2%. Your pay went up on paper but buys about 2% less." },
+        { "type": "mcq", "prompt": "Which is an example of 'cost-push' inflation?", "options": ["Consumers suddenly spend more", "A surge in oil prices raises firms' costs, and they pass them on", "The government cuts taxes", "Wages fall"], "answer": 1, "explanation": "Cost-push inflation comes from rising production costs; 'demand-pull' comes from spending outrunning supply. In reality episodes often involve both, and economists debate the mix." }
+      ],
+      "goDeeper": { "title": "Bank of England: “What is inflation?”", "kind": "other", "url": "https://www.bankofengland.co.uk/knowledgebank/what-is-inflation", "note": "A short, clear explainer from the people who are responsible for controlling it." }
+    },
+    {
+      "id": "econ-central-banks",
+      "title": "Central Banks and Interest Rates",
+      "blurb": "The people who try to steer the economy with a single number.",
+      "intro": "A central bank manages a country's money and, usually, aims to keep inflation low and stable. The Bank of England's main tool is Bank Rate: the interest rate it sets, which influences borrowing costs across the economy.",
+      "questions": [
+        { "type": "mcq", "prompt": "Which body sets Bank Rate in the UK?", "options": ["The Treasury", "The Bank of England's Monetary Policy Committee (MPC)", "Parliament", "The Prime Minister"], "answer": 1, "explanation": "The Bank has been operationally independent since 1997. The government sets the inflation target; the MPC decides how to hit it." },
+        { "type": "numeric", "prompt": "What is the Bank of England's inflation target, as a percentage CPI rate per year?", "answer": 2, "unit": "%", "explanation": "The target is 2%. Many central banks use the same, aiming for low but positive inflation." },
+        { "type": "order", "prompt": "Put the chain of effects of a rate rise in order.", "items": ["The Bank raises Bank Rate", "Banks raise rates on loans and mortgages", "Households and firms borrow and spend less", "Demand cools and price rises slow"], "explanation": "Economists call this the monetary transmission mechanism. Higher rates also make saving more attractive." },
+        { "type": "tf", "prompt": "A change in interest rates affects inflation immediately.", "answer": false, "explanation": "Milton Friedman famously said monetary policy works with 'long and variable lags': the full effect can take a year or two." },
+        { "type": "mcq", "prompt": "What is a real cost of raising interest rates to fight inflation?", "options": ["It makes prices rise faster", "It can slow growth and raise unemployment, and raises mortgage costs", "It increases the money supply", "It has no costs"], "answer": 1, "explanation": "The case for raising rates is that high inflation erodes savings and wages and, if unchecked, can become entrenched. Whether the pain is worth it is the central policy trade-off." }
+      ],
+      "goDeeper": { "title": "Bank of England: “Monetary Policy Committee”", "kind": "other", "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate", "note": "See the minutes of a recent meeting to watch the arguments play out." }
+    },
+    {
+      "id": "econ-game-theory",
+      "title": "Game Theory Basics",
+      "blurb": "Why two rational people can both end up worse off.",
+      "intro": "Game theory studies strategic situations, where the best choice for you depends on what others do. The most famous example is the Prisoner's Dilemma, devised in the 1950s, which shows how individually rational choices can lead to a collectively bad outcome.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the heart of the Prisoner's Dilemma?", "options": ["Cooperating is individually best", "Each player's best move is to defect, even though both would be better off if both cooperated", "The police always win", "Both players are irrational"], "answer": 1, "explanation": "Whatever the other player does, defecting is better for you — yet if both defect, both do worse than if both had cooperated." },
+        { "type": "numeric", "prompt": "Two suspects are questioned separately. Both stay silent: 1 year each. Both confess: 3 years each. If only one confesses, they go free and the other gets 5 years. If both play their best individual strategy, how many years does each get?", "answer": 3, "unit": "years", "explanation": "If the other stays silent, confessing gets 0 years instead of 1. If the other confesses, confessing gets 3 instead of 5. Confessing always wins, so both confess and both serve 3 — worse than the 1 year they'd have got by cooperating." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Dominant strategy", "right": "The best choice whatever the other player does" }, { "left": "Nash equilibrium", "right": "No player can gain by changing their strategy alone" }, { "left": "Zero-sum game", "right": "One player's gain is exactly the other's loss" }, { "left": "Tit-for-tat", "right": "Cooperate first, then copy the other player's last move" }], "explanation": "John Nash formalised the equilibrium idea in 1950; it earned him a Nobel Prize in 1994." },
+        { "type": "mcq", "prompt": "Which is the best example of a Prisoner's Dilemma in business?", "options": ["Two rival firms each cut prices to win customers, and both end up with lower profits than if both had kept prices high", "A firm hiring a new CEO", "A monopoly raising prices", "A bank's merger"], "answer": 0, "explanation": "Each firm gains by undercutting, but when both do it, both lose. This is partly why competition law and informal cartels are so interesting to economists." },
+        { "type": "mcq", "prompt": "Why can cooperation survive when the same game is played over and over?", "options": ["People get nicer", "The threat of future retaliation and the promise of future rewards make cooperating worthwhile", "The rules change", "Defecting becomes impossible"], "answer": 1, "explanation": "In political scientist Robert Axelrod's 1980s computer tournaments, the simple 'tit-for-tat' strategy did best, helping explain how trust and cooperation emerge." }
+      ],
+      "goDeeper": { "title": "Robert Axelrod, The Evolution of Cooperation", "kind": "book", "url": "https://plato.stanford.edu/entries/prisoner-dilemma/", "note": "The SEP entry on the Prisoner's Dilemma is a clear guide." }
+    },
+    {
+      "id": "econ-comparative-advantage",
+      "title": "Comparative Advantage",
+      "blurb": "Why trade helps even the country that's better at everything.",
+      "intro": "In 1817, economist David Ricardo showed something surprising: two countries can both gain from trade even if one is better at producing everything. The key is not who is best, but who gives up least.",
+      "questions": [
+        { "type": "numeric", "prompt": "In one hour, Country A can make 6 cloth OR 3 wine. How many units of cloth does A give up to make 1 unit of wine?", "answer": 2, "explanation": "3 wine costs 6 cloth, so 1 wine costs 2 cloth. That's A's opportunity cost of wine." },
+        { "type": "mcq", "prompt": "Country B can make 1 cloth OR 1 wine per hour (worse than A at both). B's opportunity cost of 1 wine is 1 cloth; A's is 2 cloth. Which good should B specialise in?", "options": ["Cloth", "Wine", "Neither: B should not trade", "Both equally"], "answer": 1, "explanation": "B has the lower opportunity cost of wine, so B has the comparative advantage in wine, even though A is better at making it in absolute terms." },
+        { "type": "tf", "prompt": "Trade can benefit both countries even when one is better at producing everything.", "answer": true, "explanation": "What matters is opportunity cost. If each specialises where its sacrifice is smallest and they trade, total output rises and both can end up with more." },
+        { "type": "mcq", "prompt": "Who developed the theory of comparative advantage?", "options": ["Adam Smith", "David Ricardo", "Karl Marx", "John Maynard Keynes"], "answer": 1, "explanation": "Ricardo used England and Portugal, cloth and wine as his example, in On the Principles of Political Economy and Taxation (1817)." },
+        { "type": "mcq", "prompt": "Which is a fair caveat to the argument for free trade?", "options": ["Trade never creates winners or losers", "Gains are shared unevenly: workers in industries hit by imports can lose out, so how to help them is debated", "Trade only helps rich countries", "Comparative advantage has been disproved"], "answer": 1, "explanation": "Most economists agree trade raises total income. Disagreement is about distribution: some argue for compensation and retraining, others for protecting key industries." }
+      ],
+      "goDeeper": { "title": "Ricardo, On the Principles of Political Economy and Taxation (chapter 7)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Comparative_advantage", "note": "Chapter 7, 'On Foreign Trade', contains the famous wine-and-cloth example." }
+    }
+  ]
+}

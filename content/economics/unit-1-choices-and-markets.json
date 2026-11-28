@@ -1,0 +1,65 @@
+{
+  "id": "econ-1",
+  "subject": "economics",
+  "title": "Choices & Markets",
+  "description": "Scarcity, prices and when markets go wrong.",
+  "lessons": [
+    {
+      "id": "econ-opportunity-cost",
+      "title": "Opportunity Cost",
+      "blurb": "The real price of anything is what you give up.",
+      "intro": "Economics begins with scarcity: we have limited time, money and resources, but unlimited wants. So every choice means giving something up. The value of the best thing you give up is called the opportunity cost.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the opportunity cost of a choice?", "options": ["The money you pay", "The value of the next-best alternative you give up", "The time it takes", "The price of the cheapest option"], "answer": 1, "explanation": "Opportunity cost isn't only money. It's whatever you could have had instead. 'There's no such thing as a free lunch': even free things cost your time." },
+        { "type": "numeric", "prompt": "You could work 4 hours at £15/hour, or go to a free concert instead. What is the opportunity cost of going to the concert, in £?", "answer": 60, "unit": "£", "explanation": "4 × £15 = £60 of foregone wages. The ticket is free, but the evening isn't." },
+        { "type": "tf", "prompt": "Opportunity cost only counts money you actually pay.", "answer": false, "explanation": "It includes time, effort and missed opportunities. A student's real cost of university includes the wages they could have earned." },
+        { "type": "match", "prompt": "Match each concept with its meaning.", "pairs": [{ "left": "Scarcity", "right": "Limited resources against unlimited wants" }, { "left": "Trade-off", "right": "Giving up one thing to get another" }, { "left": "Opportunity cost", "right": "The value of the best alternative forgone" }, { "left": "Sunk cost", "right": "A cost already spent that can't be recovered" }], "explanation": "These four ideas underpin almost everything else in economics." },
+        { "type": "mcq", "prompt": "You paid £20 for a film ticket but 20 minutes in, it's awful. According to economists, how should the £20 affect your decision to stay?", "options": ["Stay: you've already paid", "It shouldn't: the money is gone either way, so compare enjoyment of staying vs. leaving", "Leave and ask for a refund", "Stay only if the film is long"], "answer": 1, "explanation": "The £20 is a sunk cost. Rational decisions look forward: is the rest of the film worth more than what else you could do with the time? Letting sunk costs sway us is called the sunk cost fallacy." }
+      ],
+      "goDeeper": { "title": "Tim Harford, The Undercover Economist", "kind": "book", "url": "https://en.wikipedia.org/wiki/Opportunity_cost", "note": "A very readable introduction to how economists think about everyday life." }
+    },
+    {
+      "id": "econ-supply-demand",
+      "title": "Supply and Demand",
+      "blurb": "How prices are set without anyone setting them.",
+      "intro": "In a market, buyers' demand and sellers' supply interact to determine prices. Adam Smith, in The Wealth of Nations (1776), described how this seems to guide production as if by an 'invisible hand'.",
+      "questions": [
+        { "type": "mcq", "prompt": "The law of demand says that, other things equal, when the price of a good rises…", "options": ["People want to buy more", "The quantity people want to buy falls", "Supply falls", "Nothing changes"], "answer": 1, "explanation": "'Other things equal' (ceteris paribus) matters: we're isolating the effect of price alone. Higher price: some buyers switch or go without." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Demand", "right": "How much buyers want at each price" }, { "left": "Supply", "right": "How much sellers offer at each price" }, { "left": "Equilibrium", "right": "The price where quantity demanded equals quantity supplied" }, { "left": "Shortage", "right": "Demand exceeds supply at the current price" }], "explanation": "Equilibrium means 'balance'. At that price, there's no pressure for it to change." },
+        { "type": "mcq", "prompt": "A frost destroys much of the coffee crop. What happens to the coffee price?", "options": ["It falls, because supply fell", "It rises, because supply fell while demand is unchanged", "Nothing", "Demand falls to zero"], "answer": 1, "explanation": "A fall in supply shifts the supply curve left; at the old price there's a shortage, which pushes the price up until balance is restored." },
+        { "type": "order", "prompt": "A price is set above the equilibrium. Put what follows in order.", "items": ["Sellers want to sell more than buyers want to buy: a surplus appears", "Unsold stock builds up, so sellers cut prices", "As prices fall, buyers want more and sellers offer less", "The price settles where supply equals demand"], "explanation": "This self-correcting process is why markets can coordinate millions of decisions without central planning." },
+        { "type": "tf", "prompt": "A legal price ceiling set below the market price (like some rent controls) tends to create a shortage.", "answer": true, "explanation": "At the capped price, more people want the good than sellers will supply. Economists broadly agree on this effect; the debate is whether benefits to those who get the cheaper rent outweigh the costs." },
+        { "type": "mcq", "prompt": "Which change would shift the demand for a normal good to the right (more demand at every price)?", "options": ["A fall in consumers' incomes", "A rise in consumers' incomes", "A fall in the price of the good itself", "A new supplier entering the market"], "answer": 1, "explanation": "Richer buyers want more at any given price. A change in the good's own price causes a movement along the curve, not a shift of it." }
+      ],
+      "goDeeper": { "title": "Adam Smith, The Wealth of Nations (Book I, chapters 1–7)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Supply_and_demand", "note": "Smith's pin factory example is in chapter 1." }
+    },
+    {
+      "id": "econ-elasticity",
+      "title": "Elasticity: How Sensitive Are Buyers?",
+      "blurb": "Why a price rise hurts sales of some goods and not others.",
+      "intro": "Price elasticity of demand measures how much the quantity people buy responds to a change in price. A bouncy, elastic good drops sharply when its price rises; a stubborn, inelastic one hardly changes.",
+      "questions": [
+        { "type": "mcq", "prompt": "Price elasticity of demand is calculated as…", "options": ["Change in price ÷ change in income", "% change in quantity demanded ÷ % change in price", "Price × quantity", "Profit ÷ revenue"], "answer": 1, "explanation": "If the answer (ignoring sign) is above 1, demand is elastic; below 1, inelastic." },
+        { "type": "numeric", "prompt": "When the price rises by 10%, the quantity demanded falls by 20%. What is the size of the price elasticity of demand?", "answer": 2, "explanation": "20% ÷ 10% = 2. Since it is above 1, demand is elastic: buyers are quite sensitive to price." },
+        { "type": "mcq", "prompt": "Which good probably has the most inelastic demand?", "options": ["A particular brand of crisps", "A holiday in Spain", "Life-saving medication", "A latte at one specific cafe"], "answer": 2, "explanation": "When there's no good substitute and the good is a necessity, people keep buying even at much higher prices." },
+        { "type": "tf", "prompt": "Goods with many close substitutes tend to have more elastic demand.", "answer": true, "explanation": "If your usual brand gets dearer, you can easily switch. Where there's no alternative, you can't." },
+        { "type": "mcq", "prompt": "If demand for a product is inelastic and the seller raises the price, what usually happens to total revenue?", "options": ["It falls", "It rises", "It stays the same", "It depends on the weather"], "answer": 1, "explanation": "Sales volume falls proportionally less than the price rises. This is why governments tax things with inelastic demand, like fuel and tobacco, and why it's a politically contentious choice." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Price elasticity of demand”", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand", "note": "Look at the table of real-world elasticity estimates." }
+    },
+    {
+      "id": "econ-externalities",
+      "title": "When Markets Fail: Externalities",
+      "blurb": "What happens when the price leaves out part of the cost.",
+      "intro": "Markets usually allocate resources well, but not always. An externality is a cost or benefit that falls on people who aren't part of the transaction — and so isn't included in the price. Economists disagree about the best fix.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is an externality?", "options": ["A foreign export", "A cost or benefit to third parties that isn't reflected in the price", "A tax", "A kind of profit"], "answer": 1, "explanation": "If a factory's pollution harms neighbours who get no compensation, the factory's price doesn't include that harm, so too much of the product is made." },
+        { "type": "match", "prompt": "Match each term with an example or meaning.", "pairs": [{ "left": "Negative externality", "right": "Factory pollution harming nearby residents" }, { "left": "Positive externality", "right": "Vaccination protecting others too" }, { "left": "Public good", "right": "Something nobody can be excluded from and that one person's use doesn't reduce, like street lighting" }, { "left": "Free rider", "right": "Someone who benefits without paying" }], "explanation": "Public goods and free riders explain why governments, rather than markets, often provide things like defence and street lighting." },
+        { "type": "mcq", "prompt": "A Pigouvian tax, such as a carbon tax, is meant to…", "options": ["Raise prices for no reason", "Make the price include the external cost, so people take it into account", "Ban a product", "Reward polluters"], "answer": 1, "explanation": "Arthur Pigou (1920) argued that a tax equal to the harm done makes the polluter pay, aligning private and social costs." },
+        { "type": "mcq", "prompt": "Ronald Coase argued that, when property rights are clear and bargaining is cheap, affected parties can often reach a fix without government. What is the usual objection?", "options": ["Bargaining costs are often too high when many people are involved", "Property rights don't exist", "Pollution is good", "Coase was wrong about prices"], "answer": 0, "explanation": "Imagine negotiating with thousands of people affected by a factory. Critics say that makes the Coasean solution unrealistic. Defenders reply that government failure can be worse than market failure." },
+        { "type": "tf", "prompt": "Because markets are efficient, externalities can never cause problems.", "answer": false, "explanation": "Markets are efficient only under certain conditions. Externalities are one of the classic reasons they can fall short — which is why climate policy is, in large part, an economics debate." }
+      ],
+      "goDeeper": { "title": "Garrett Hardin, “The Tragedy of the Commons” (1968) / Coase, “The Problem of Social Cost”", "kind": "essay", "url": "https://en.wikipedia.org/wiki/Externality", "note": "Read the two together: one argues for regulation, the other for bargaining." }
+    }
+  ]
+}

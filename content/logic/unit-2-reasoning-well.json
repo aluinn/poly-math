@@ -1,0 +1,67 @@
+{
+  "id": "logic-2",
+  "subject": "logic",
+  "title": "Reasoning Well",
+  "description": "Common fallacies and how to update your beliefs sensibly.",
+  "lessons": [
+    {
+      "id": "logic-fallacies-relevance",
+      "title": "Fallacies of Relevance",
+      "blurb": "When the reasons have nothing to do with the claim.",
+      "intro": "A fallacy is a pattern of reasoning that looks persuasive but doesn't actually support its conclusion. Names help: once you can label a trick, you spot it everywhere. This lesson covers fallacies where the 'reason' just isn't relevant.",
+      "questions": [
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“Don't listen to his case for recycling — he once left a tap running.”", "options": ["Ad hominem", "Straw man", "Red herring", "False dilemma"], "answer": 0, "explanation": "Ad hominem ('to the person') attacks the speaker instead of the argument. Whether he's consistent doesn't settle whether recycling is a good idea." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "A: “We should spend a little more on public libraries.” B: “So you want to abandon schools and put all our money into books?”", "options": ["Straw man", "Appeal to authority", "Slippery slope", "Post hoc"], "answer": 0, "explanation": "A straw man misrepresents someone's view into a weaker one that's easier to knock down. The charitable alternative is called steel-manning: stating the other side's view in its strongest form." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“A famous actor says this supplement cures anxiety, so it must work.”", "options": ["Appeal to irrelevant authority", "Circular reasoning", "Red herring", "Ad hominem"], "answer": 0, "explanation": "Citing experts can be perfectly reasonable, but only when they're experts in the relevant field and there's consensus among them. An actor's fame isn't medical evidence." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "Teacher: “Why didn't you hand in your essay?” Student: “Well, what about the time you lost the whole class's test papers?”", "options": ["Red herring", "False dilemma", "Post hoc", "Affirming the consequent"], "answer": 0, "explanation": "A red herring drags in an irrelevant topic to distract. The name comes from the practice of dragging a smoked herring across a trail to throw hunting dogs off the scent." },
+        { "type": "match", "prompt": "Match each fallacy with its description.", "pairs": [{ "left": "Ad hominem", "right": "Attacking the person rather than the argument" }, { "left": "Straw man", "right": "Misrepresenting a view to make it easier to attack" }, { "left": "Red herring", "right": "Diverting attention to an irrelevant topic" }, { "left": "Appeal to popularity", "right": "Claiming something is true because many people believe it" }], "explanation": "Appeal to popularity (argumentum ad populum) is tempting because crowds are sometimes right — but popularity isn't proof, as every once-popular false belief shows." },
+        { "type": "tf", "prompt": "Pointing out that a researcher is funded by a company with a stake in the result is always an ad hominem fallacy.", "answer": false, "explanation": "A conflict of interest is a legitimate reason to check the evidence more carefully. It becomes fallacious only if you dismiss the argument itself without examining it." }
+      ],
+      "goDeeper": { "title": "Your Logical Fallacy Is (website) / Wikipedia: “List of fallacies”", "kind": "other", "url": "https://yourlogicalfallacyis.com/", "note": "A quick visual guide. Note: a good argument can still be accompanied by a fallacy elsewhere — judge each claim on its merits." }
+    },
+    {
+      "id": "logic-fallacies-causation",
+      "title": "Fallacies of Cause and Choice",
+      "blurb": "Bad causes, false choices and going in circles.",
+      "intro": "This second set of fallacies includes some of the commonest tricks in everyday debate: mistaking sequence for cause, offering only two options when there are more, and proving a claim by assuming it.",
+      "questions": [
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“I wore my lucky socks and we won the match. The socks made us win.”", "options": ["Post hoc ergo propter hoc", "Slippery slope", "False dilemma", "Ad hominem"], "answer": 0, "explanation": "'After this, therefore because of this': one event following another doesn't show that it caused it. Many superstitions are built on this error." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“You're either with us, or you're against us.”", "options": ["False dilemma", "Circular reasoning", "Red herring", "Straw man"], "answer": 0, "explanation": "A false dilemma presents two options as if they were the only ones. Real situations often have middle positions, third options, or neither." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“If we let students hand in one essay a day late, soon no deadlines will exist and learning will collapse.”", "options": ["Slippery slope", "Appeal to authority", "Affirming the consequent", "Ad hominem"], "answer": 0, "explanation": "The slippery slope claims, without evidence, that one small step leads inevitably to a disaster." },
+        { "type": "fallacy", "prompt": "Which fallacy is this?", "argument": "“This book is completely reliable, because it says so itself, and a reliable book wouldn't lie.”", "options": ["Circular reasoning (begging the question)", "False dilemma", "Post hoc", "Red herring"], "answer": 0, "explanation": "The conclusion is secretly assumed in the premise. The argument can't persuade anyone who doesn't already agree." },
+        { "type": "mcq", "prompt": "Ice-cream sales and drowning deaths both rise in summer. What is the best explanation?", "options": ["Ice cream causes drowning", "Drowning causes ice-cream sales", "A common cause: hot weather", "It's pure coincidence, always"], "answer": 2, "explanation": "A third factor (a confounder) can drive two things that aren't causally linked. 'Correlation does not imply causation' is a warning to look for confounders." },
+        { "type": "tf", "prompt": "A slippery-slope argument is always fallacious.", "answer": false, "explanation": "If there's good evidence that each step really does lead to the next, the reasoning can be sound. The fallacy is asserting the chain without supporting it." }
+      ],
+      "goDeeper": { "title": "Tyler Vigen, “Spurious Correlations”", "kind": "other", "url": "https://www.tylervigen.com/spurious-correlations", "note": "Funny charts of unrelated things that happen to move together." }
+    },
+    {
+      "id": "logic-bayes-update",
+      "title": "Bayesian Reasoning: Updating Beliefs",
+      "blurb": "How to change your mind by the right amount.",
+      "intro": "Thomas Bayes (c. 1701–1761), an English minister and mathematician, worked out how to revise a belief in light of new evidence. His theorem, published after his death in 1763, is now at the heart of statistics, medicine and AI. You can use the idea without any maths.",
+      "questions": [
+        { "type": "match", "prompt": "Match each Bayesian term with its meaning.", "pairs": [{ "left": "Prior", "right": "Your belief before seeing the new evidence" }, { "left": "Likelihood", "right": "How probable the evidence is if the hypothesis is true" }, { "left": "Posterior", "right": "Your updated belief after the evidence" }, { "left": "Base rate", "right": "How common something is in the general population" }], "explanation": "Bayes' theorem combines the prior and the likelihood to give the posterior." },
+        { "type": "order", "prompt": "Put the steps of Bayesian updating in order.", "items": ["Start with a prior belief based on what you already know", "Observe new evidence", "Ask how likely this evidence would be if you were right, versus if you were wrong", "Update to a new, revised belief"], "explanation": "The crucial step is the third: evidence is only strong if it's much likelier under one hypothesis than under the alternative." },
+        { "type": "mcq", "prompt": "When should a piece of evidence shift your belief a lot?", "options": ["When it's dramatic or surprising", "When it's far more likely if your hypothesis is true than if it's false", "When it comes from a friend", "Whenever it's recent"], "answer": 1, "explanation": "A rain cloud is weak evidence of a storm if clouds are common on dry days. What matters is the ratio of how likely the evidence is under each hypothesis." },
+        { "type": "mcq", "prompt": "In Bayesian terms, what does 'extraordinary claims require extraordinary evidence' mean?", "options": ["Low-prior claims need evidence that's overwhelmingly more likely if the claim is true", "All claims need the same evidence", "Evidence doesn't matter", "Only scientists can judge claims"], "answer": 0, "explanation": "If a claim starts out very improbable, only very strong evidence can lift it. The saying is associated with Carl Sagan, but the logic goes back to Hume's essay on miracles." },
+        { "type": "tf", "prompt": "Bayesian reasoning says you should become 100% certain after one piece of supporting evidence.", "answer": false, "explanation": "Evidence shifts your credence by degrees, depending on how strong it is. Certainty is rarely warranted, and a good Bayesian stays open to updating." },
+        { "type": "fill", "prompt": "Bayes' rule tells us how to update our beliefs in light of new ___.", "answer": "evidence", "bank": ["evidence", "rumours", "opinions", "authority"], "explanation": "Beliefs should track evidence. Updating by the right amount, neither stubbornly nor wildly, is a core skill of good thinkers." }
+      ],
+      "goDeeper": { "title": "Eliezer Yudkowsky, “An Intuitive Explanation of Bayes' Theorem”", "kind": "essay", "url": "https://arbital.com/p/bayes_rule/", "note": "Also try Sharon McGrayne's The Theory That Would Not Die for the history." }
+    },
+    {
+      "id": "logic-base-rates",
+      "title": "Base Rates and the Medical Test Puzzle",
+      "blurb": "Why a positive test often means less than you'd think.",
+      "intro": "Here's one of the most important puzzles in reasoning. A disease affects 1 in 100 people. A test catches 90% of people who have it, but also wrongly flags 10% of healthy people. You test positive: how likely is it that you have the disease? Most people, including many doctors, say about 90%. Let's work it out.",
+      "questions": [
+        { "type": "numeric", "prompt": "Imagine 1,000 people. The disease affects 1 in 100. How many of the 1,000 actually have it?", "answer": 10, "explanation": "1% of 1,000 = 10 sick people and 990 healthy ones. Thinking in whole numbers like this (natural frequencies) makes Bayesian puzzles much easier." },
+        { "type": "numeric", "prompt": "The test catches 90% of the 10 sick people (true positives) and wrongly flags 10% of the 990 healthy people (false positives). How many people in total test positive?", "answer": 108, "explanation": "True positives: 0.9 × 10 = 9. False positives: 0.1 × 990 = 99. Total positives: 9 + 99 = 108." },
+        { "type": "numeric", "prompt": "Of those 108 positive results, 9 are truly sick. What percentage of positives are really sick? (Round to one decimal place.)", "answer": 8.3, "tolerance": 0.5, "unit": "%", "explanation": "9 ÷ 108 ≈ 8.3%. Despite a '90% accurate' test, a positive result means only about an 8% chance of illness, because the disease is rare and false positives from the healthy majority swamp the true ones." },
+        { "type": "mcq", "prompt": "What error do people make when they say a positive result means a 90% chance of disease?", "options": ["Base rate neglect: ignoring how rare the condition is to begin with", "Ad hominem", "Slippery slope", "Straw man"], "answer": 0, "explanation": "Base rate neglect is forgetting the prior. The rarer the condition, the more false positives outnumber true positives." },
+        { "type": "mcq", "prompt": "Same test, but now the disease affects 1 in 2 people. Is a positive result more or less reliable than before?", "options": ["More reliable", "Less reliable", "Exactly the same", "Unreliable either way"], "answer": 0, "explanation": "With a high base rate, true positives outnumber false positives, so a positive test is much more trustworthy. The same test can mean very different things in different populations." }
+      ],
+      "goDeeper": { "title": "Gerd Gigerenzer, Reckoning with Risk", "kind": "book", "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy", "note": "Gigerenzer shows how natural frequencies help doctors and patients understand test results." }
+    }
+  ]
+}
