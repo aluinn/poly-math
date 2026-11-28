@@ -1,0 +1,10 @@
+[
+  { "id": "philosophy", "name": "Philosophy", "tagline": "How should we think and live?", "icon": "🦉", "color": "#a78bfa" },
+  { "id": "politics", "name": "Politics", "tagline": "Power, rights and how states work", "icon": "🏛️", "color": "#f97362" },
+  { "id": "maths", "name": "Mathematics", "tagline": "The language of pattern and proof", "icon": "∑", "color": "#38bdf8" },
+  { "id": "economics", "name": "Economics", "tagline": "Choices, markets and trade-offs", "icon": "📈", "color": "#34d399" },
+  { "id": "history", "name": "History", "tagline": "How the past shaped the present", "icon": "📜", "color": "#f5b942" },
+  { "id": "science", "name": "Science", "tagline": "How we know what we know about nature", "icon": "🔬", "color": "#2dd4bf" },
+  { "id": "logic", "name": "Logic", "tagline": "The craft of good reasoning", "icon": "🧩", "color": "#f472b6" },
+  { "id": "literature", "name": "Literature", "tagline": "Stories, style and meaning", "icon": "📖", "color": "#fb923c" }
+]

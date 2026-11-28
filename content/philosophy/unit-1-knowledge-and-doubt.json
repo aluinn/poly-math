@@ -1,0 +1,295 @@
+{
+  "id": "phil-1",
+  "subject": "philosophy",
+  "title": "Knowledge & Doubt",
+  "description": "What can we know, and how can we be sure?",
+  "lessons": [
+    {
+      "id": "phil-socratic-method",
+      "title": "The Socratic Method",
+      "blurb": "Learning by being asked better questions.",
+      "intro": "Socrates (c. 470–399 BC) walked around Athens questioning people about justice, courage and virtue. He wrote nothing down — we know him mainly through his student Plato. His trademark was not giving answers but asking questions that exposed hidden assumptions.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "What is the Socratic method, at its heart?",
+          "options": [
+            "Testing ideas by asking a series of probing questions",
+            "Memorising the teacher's lecture word for word",
+            "Winning a debate by speaking louder and longer",
+            "Writing essays that defend one fixed doctrine"
+          ],
+          "answer": 0,
+          "explanation": "The method works by questioning: someone states a confident claim, and Socrates asks follow-up questions until the claim's hidden assumptions or contradictions come into view."
+        },
+        {
+          "type": "tf",
+          "prompt": "Socrates wrote several books explaining his philosophy.",
+          "answer": false,
+          "explanation": "Socrates wrote nothing. What we know of him comes from others — mainly Plato's dialogues, plus Xenophon and the comic playwright Aristophanes — so the 'real' Socrates is partly a matter of interpretation."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the stages of a Socratic cross-examination in order.",
+          "items": [
+            "Someone states a confident definition, e.g. “Courage is never retreating.”",
+            "Socrates asks them to test it against a case",
+            "A counterexample appears: a soldier who retreats to fight on is still brave",
+            "The definition is revised, and the search continues"
+          ],
+          "explanation": "This testing procedure is called the elenchus. It usually ends not in a final answer but in a better-refined question."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each term from the Socratic tradition to its meaning.",
+          "pairs": [
+            { "left": "Elenchus", "right": "Cross-examining a claim to expose contradictions" },
+            { "left": "Aporia", "right": "A state of puzzlement, realising you don't know" },
+            { "left": "Maieutics", "right": "“Midwifery”: helping someone give birth to their own ideas" },
+            { "left": "Socratic irony", "right": "Pretending to know less than you do, to draw people out" }
+          ],
+          "explanation": "Plato has Socrates describe himself as a midwife of ideas (maieutics). Aporia — being stuck — is not failure: it is often where real thinking begins."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In Plato's Apology, why does Socrates say he may be wiser than others?",
+          "options": [
+            "He has read more books than anyone in Athens",
+            "He is aware that he does not know what he does not know",
+            "He has won more public debates",
+            "The gods taught him the answers privately"
+          ],
+          "answer": 1,
+          "explanation": "The Oracle at Delphi supposedly called him the wisest man. Socrates concluded this meant that, unlike people who thought they knew, he at least knew the limits of his own knowledge."
+        },
+        {
+          "type": "fill",
+          "prompt": "In 399 BC Socrates was tried in Athens for impiety and for corrupting the ___.",
+          "answer": "youth",
+          "bank": ["youth", "army", "senate", "priests"],
+          "explanation": "The charges were impiety (not honouring the city's gods) and corrupting the young. A jury of several hundred citizens convicted him, and he accepted a sentence of death by drinking hemlock."
+        }
+      ],
+      "goDeeper": {
+        "title": "Stanford Encyclopedia of Philosophy: “Socrates”",
+        "kind": "sep",
+        "url": "https://plato.stanford.edu/entries/socrates/",
+        "note": "Or read Plato's short dialogue Euthyphro — a perfect first taste of the method."
+      }
+    },
+    {
+      "id": "phil-platos-cave",
+      "title": "Plato's Cave",
+      "blurb": "What if what you see is only shadows?",
+      "intro": "In his book the Republic, Plato imagines prisoners chained inside a cave since birth, facing a wall. Behind them a fire burns, and objects carried past it cast shadows on the wall. It is the most famous image in Western philosophy.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In the allegory, the shadows on the cave wall stand for…",
+          "options": [
+            "The appearances and opinions we take for the whole of reality",
+            "The gods of Athens",
+            "The laws of the city",
+            "The dreams of sleeping people"
+          ],
+          "answer": 0,
+          "explanation": "The prisoners have only ever seen shadows, so they take shadows for reality. For Plato, the everyday world of changing appearances is like this: real enough to us, but a pale copy of something deeper."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the story in order.",
+          "items": [
+            "Prisoners watch shadows on the wall",
+            "One prisoner is freed and turned toward the fire",
+            "He is dragged up into the dazzling sunlight",
+            "He slowly sees real things, and finally the sun itself",
+            "He returns to the cave, and the others laugh at him"
+          ],
+          "explanation": "Plato stresses how painful and disorienting each step is: enlightenment is not comfortable. The ending also hints at Socrates' fate, since Athens put him to death."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each part of the allegory to what it represents.",
+          "pairs": [
+            { "left": "Shadows on the wall", "right": "Appearances and mere opinion" },
+            { "left": "The sun", "right": "The Form of the Good" },
+            { "left": "The climb out of the cave", "right": "Education and the mind's ascent" },
+            { "left": "The returning prisoner", "right": "The philosopher who tries to enlighten others" }
+          ],
+          "explanation": "Plato spells out this reading himself in the surrounding text. The sun, which makes seeing possible, is compared to the Form of the Good, which makes knowing possible."
+        },
+        {
+          "type": "tf",
+          "prompt": "Plato argues that our senses give us the most reliable knowledge of reality.",
+          "answer": false,
+          "explanation": "The opposite: Plato distrusts the senses, since they show a changing world of appearances. He thinks real knowledge comes through reason, grasping unchanging Forms."
+        },
+        {
+          "type": "fill",
+          "prompt": "Plato called the perfect, unchanging patterns behind everyday things the ___.",
+          "answer": "Forms",
+          "bank": ["Forms", "Atoms", "Shadows", "Laws"],
+          "accept": ["Ideas"],
+          "explanation": "Every beautiful thing is imperfect and temporary, but Plato thought Beauty itself — the Form — is perfect and eternal. The Forms are what the philosopher glimpses outside the cave."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In which of Plato's works does the allegory of the cave appear?",
+          "options": ["The Apology", "The Republic", "The Meno", "The Symposium"],
+          "answer": 1,
+          "explanation": "It opens Book VII of the Republic, a long dialogue about justice and the ideal city. It is told by Socrates to Plato's brother Glaucon."
+        }
+      ],
+      "goDeeper": {
+        "title": "Plato, Republic, Book VII (514a–520a)",
+        "kind": "book",
+        "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+        "note": "The original passage is only a few pages long. The Wikipedia entry is a good companion."
+      }
+    },
+    {
+      "id": "phil-descartes-cogito",
+      "title": "Descartes: “I think, therefore I am”",
+      "blurb": "Doubt everything — and find one thing left standing.",
+      "intro": "René Descartes (1596–1650) wanted knowledge built on rock, not sand. So he tried an experiment: reject anything that can be doubted, however slightly, and see what survives. This is called the method of doubt.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "What was Descartes' method of doubt designed to do?",
+          "options": [
+            "Prove that nothing can be known",
+            "Find a belief so certain that it cannot be doubted",
+            "Defend the senses against sceptics",
+            "Replace science with religion"
+          ],
+          "answer": 1,
+          "explanation": "Descartes was not a sceptic: he used doubt as a tool. If he could find one indubitable truth, he could try to rebuild knowledge from there."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the “evil demon” in Descartes' Meditations?",
+          "options": [
+            "A real spirit that haunted him as a child",
+            "A thought experiment: a powerful being devoted to deceiving me about everything",
+            "A symbol of the Church's authority",
+            "An argument made by his critics"
+          ],
+          "answer": 1,
+          "explanation": "It is a thought experiment, not a belief. Even if a demon were deceiving him about the outside world — and even about arithmetic — could anything still be certain?"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps of Descartes' reasoning in order.",
+          "items": [
+            "Doubt everything that can possibly be doubted",
+            "Imagine a powerful deceiver fooling me about everything",
+            "Notice: to be deceived, there must be someone being deceived",
+            "Conclude: “I think, therefore I am” is certain"
+          ],
+          "explanation": "Even the most extreme doubt requires a doubter. The very act of doubting or being fooled is a kind of thinking, so something must exist that thinks."
+        },
+        {
+          "type": "tf",
+          "prompt": "Descartes concluded that he himself might not exist.",
+          "answer": false,
+          "explanation": "The reverse. His own existence is the one thing he cannot coherently doubt, because the doubting itself proves a thinker exists."
+        },
+        {
+          "type": "fill",
+          "prompt": "The Latin phrase cogito ergo sum means “I think, therefore I ___.”",
+          "answer": "am",
+          "bank": ["am", "doubt", "believe", "err"],
+          "accept": ["exist"],
+          "explanation": "It first appeared in French in his Discourse on Method (1637) and in Latin in the Principles of Philosophy (1644). In the Meditations he puts it differently: “I am, I exist” is true whenever I think it."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does the cogito establish, at this stage of Descartes' argument?",
+          "options": [
+            "That the physical world exists",
+            "That God exists",
+            "That I exist as a thinking thing",
+            "That my body is real"
+          ],
+          "answer": 2,
+          "explanation": "It is a small foundation: just the existence of a thinking subject. Descartes spends the rest of the Meditations trying — controversially — to build back up to God and the physical world from it."
+        }
+      ],
+      "goDeeper": {
+        "title": "Descartes, Meditations on First Philosophy (Meditations I–II)",
+        "kind": "book",
+        "url": "https://plato.stanford.edu/entries/descartes/",
+        "note": "The two opening Meditations are short and strikingly personal. The SEP entry is a good guide."
+      }
+    },
+    {
+      "id": "phil-hume-causation",
+      "title": "Hume on Causation",
+      "blurb": "You've never seen one thing make another happen.",
+      "intro": "David Hume (1711–1776), a Scottish philosopher, asked a disarming question: what do we actually observe when we say one thing causes another? His answer is both simple and unsettling.",
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "When one billiard ball hits another and it moves, what does Hume say we actually observe?",
+          "options": [
+            "A hidden force passing between the balls",
+            "One event regularly followed by another",
+            "The laws of physics in action",
+            "The intentions of the player"
+          ],
+          "answer": 1,
+          "explanation": "We see the first ball move, contact, then the second ball move. We never see a 'power' or 'necessary connection' — only a sequence."
+        },
+        {
+          "type": "match",
+          "prompt": "Match each Humean idea to its meaning.",
+          "pairs": [
+            { "left": "Constant conjunction", "right": "Events of one type always followed by events of another" },
+            { "left": "Necessary connection", "right": "The supposed “must” linking cause and effect, which we never observe" },
+            { "left": "Custom (or habit)", "right": "The mind's tendency to expect B after repeatedly seeing A then B" },
+            { "left": "Induction", "right": "Reasoning from observed cases to unobserved ones" }
+          ],
+          "explanation": "Hume's account: repeated constant conjunction trains the mind by habit to expect the effect. The feeling of 'necessity' comes from us, not from the world."
+        },
+        {
+          "type": "fill",
+          "prompt": "Hume argued that our belief in cause and effect comes from ___, not from reason.",
+          "answer": "habit",
+          "bank": ["habit", "logic", "measurement", "faith"],
+          "accept": ["custom"],
+          "explanation": "No logical proof guarantees that the future will resemble the past. We believe it because experience has trained our minds to, and we cannot help doing so."
+        },
+        {
+          "type": "tf",
+          "prompt": "Hume believed we can prove by pure logic that the sun will rise tomorrow.",
+          "answer": false,
+          "explanation": "A sunrise-free tomorrow is not a contradiction, so logic alone cannot rule it out. Our confidence rests on past experience, which assumes the future will resemble the past — the very thing in question."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the “problem of induction”?",
+          "options": [
+            "We can't justify expecting the future to resemble the past without arguing in a circle",
+            "Scientists make arithmetic mistakes",
+            "Most people don't understand statistics",
+            "Causes always come after their effects"
+          ],
+          "answer": 0,
+          "explanation": "To justify induction we would say 'it has worked so far' — but that already uses induction. The problem still fascinates philosophers of science today, including Popper and Kuhn."
+        },
+        {
+          "type": "tf",
+          "prompt": "Hume concluded that we should stop relying on cause and effect in daily life.",
+          "answer": false,
+          "explanation": "Hume says nature does not leave this to argument: habit makes us expect effects whether or not reason can justify it. He calls custom 'the great guide of human life'."
+        }
+      ],
+      "goDeeper": {
+        "title": "Hume, An Enquiry Concerning Human Understanding (Sections IV–VII)",
+        "kind": "book",
+        "url": "https://plato.stanford.edu/entries/hume/",
+        "note": "A short, readable book. The SEP entry on Hume covers causation and induction."
+      }
+    }
+  ]
+}

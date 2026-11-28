@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+/* ---------- Colour themes. Dark is the default. ---------- */
+:root,
+[data-theme="dark"] {
+  --bg: #111214;
+  --surface: #1a1b1e;
+  --surface-2: #232529;
+  --line: #2f3238;
+  --text: #f1ede4; /* warm paper white */
+  --muted: #9b9a93;
+  --good: #5fc08a;
+  --bad: #ee6a58;
+  --on-accent: #14110d;
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg: #faf7f0; /* paper */
+  --surface: #ffffff;
+  --surface-2: #f1ede2;
+  --line: #e2dccb;
+  --text: #1c1a16;
+  --muted: #6f6c62;
+  --good: #2f9e63;
+  --bad: #d8452f;
+  --on-accent: #14110d;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-accent: var(--accent, #a78bfa);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+}
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* ---------- Chunky, press-down buttons (they feel physical) ---------- */
+.btn {
+  --shade: var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.25rem;
+  padding: 0 1.5rem;
+  border-radius: 1rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--shade);
+  transform: translateY(0);
+  transition:
+    transform 70ms ease,
+    box-shadow 70ms ease,
+    filter 150ms ease,
+    opacity 150ms ease;
+}
+.btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--shade);
+}
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  box-shadow: 0 4px 0 var(--shade);
+}
+.btn-primary {
+  --shade: color-mix(in oklab, var(--accent, #a78bfa) 62%, black);
+  background: var(--accent, #a78bfa);
+  color: var(--on-accent);
+}
+.btn-good {
+  --shade: color-mix(in oklab, var(--good) 60%, black);
+  background: var(--good);
+  color: #08140d;
+}
+.btn-bad {
+  --shade: color-mix(in oklab, var(--bad) 60%, black);
+  background: var(--bad);
+  color: #1a0805;
+}
+.btn-ghost {
+  --shade: var(--line);
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--line);
+}
+
+/* Big tappable answer tiles */
+.tile {
+  --shade: var(--line);
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-radius: 1rem;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 3px 0 var(--shade);
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    transform 70ms ease,
+    box-shadow 70ms ease,
+    border-color 120ms ease,
+    background 120ms ease;
+}
+.tile:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--shade);
+}
+.tile[data-state="selected"] {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 14%, var(--surface));
+  --shade: color-mix(in oklab, var(--accent) 55%, var(--bg));
+}
+.tile[data-state="good"] {
+  border-color: var(--good);
+  background: color-mix(in oklab, var(--good) 16%, var(--surface));
+  --shade: color-mix(in oklab, var(--good) 55%, var(--bg));
+}
+.tile[data-state="bad"] {
+  border-color: var(--bad);
+  background: color-mix(in oklab, var(--bad) 16%, var(--surface));
+  --shade: color-mix(in oklab, var(--bad) 55%, var(--bg));
+}
+.tile[data-state="done"] {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.tile:disabled {
+  cursor: default;
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 1.25rem;
+}
+
+.kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 0.5rem;
+  border: 2px solid var(--line);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--muted);
+  flex: none;
+}
+
+/* Safe areas so nothing hides under the iPhone notch / home bar */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Hide scrollbars on the horizontal subject picker */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
