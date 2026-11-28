@@ -29,13 +29,14 @@ export default function ProfilePage() {
         <p className="text-muted">{completed === 0 ? "Finish a lesson to start filling in your map." : "How your education is shaping up."}</p>
       </header>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat icon="🔥" value={liveStreak(progress, today)} label="Day streak" />
         <Stat icon="🏆" value={progress.streak.longest} label="Longest streak" />
         <Stat icon="⚡" value={progress.xp} label="Total XP" />
         <Stat icon="📚" value={completed} label="Lessons done" />
       </div>
 
+     <div className="lg:grid lg:grid-cols-2 lg:gap-6">
       <section className="card mt-6 p-5">
         <h2 className="font-serif text-xl font-bold">Knowledge map</h2>
         <p className="mb-2 text-sm text-muted">Further out means more mastered. Accuracy counts, not just completion.</p>
@@ -52,7 +53,7 @@ export default function ProfilePage() {
         </p>
       </section>
 
-      <section className="card mt-6 p-5">
+      <section className="card mt-6 p-5 lg:col-span-2">
         <h2 className="mb-4 font-serif text-xl font-bold">XP by subject</h2>
         <div className="space-y-4">
           {subjects.map((s) => {
@@ -73,6 +74,7 @@ export default function ProfilePage() {
           })}
         </div>
       </section>
+     </div>
     </div>
   );
 }

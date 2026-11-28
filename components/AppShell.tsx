@@ -51,7 +51,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       {/* Solid strip behind the iPhone status bar / notch, so scrolled content never shows through it */}
       <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-40 bg-bg md:hidden" style={{ height: "env(safe-area-inset-top)" }} />
-      <main className="mx-auto w-full max-w-xl px-4 pb-32 pt-safe md:pb-12">{children}</main>
+      <main className="mx-auto w-full max-w-xl px-4 pb-32 pt-safe md:max-w-2xl md:pb-12 lg:max-w-5xl">{children}</main>
 
       {/* Mobile tab bar */}
       <nav className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-bg/95 backdrop-blur md:hidden">
