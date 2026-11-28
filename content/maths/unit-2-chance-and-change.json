@@ -1,0 +1,65 @@
+{
+  "id": "maths-2",
+  "subject": "maths",
+  "title": "Chance & Change",
+  "description": "Probability and calculus: two ways of taming uncertainty and motion.",
+  "lessons": [
+    {
+      "id": "maths-probability-intuition",
+      "title": "Probability Intuition",
+      "blurb": "Why our gut feelings about chance so often fail.",
+      "intro": "Probability measures how likely something is, on a scale from 0 (impossible) to 1 (certain) — or 0% to 100%. Our instincts about chance are famously poor, so a few key rules are worth learning.",
+      "questions": [
+        { "type": "numeric", "prompt": "What is the probability of rolling a 6 on a fair six-sided die? (Give a decimal, fraction or percentage.)", "answer": 0.16667, "tolerance": 0.001, "explanation": "One favourable outcome out of six equally likely ones: 1/6 ≈ 0.167, or about 16.7%." },
+        { "type": "numeric", "prompt": "You toss a fair coin twice. What is the probability of getting two heads?", "answer": 0.25, "tolerance": 0.001, "explanation": "The tosses are independent, so multiply: ½ × ½ = ¼. The four equally likely outcomes are HH, HT, TH, TT." },
+        { "type": "mcq", "prompt": "A fair coin has landed heads five times in a row. What is the probability the next toss is heads?", "options": ["Less than ½, because tails is 'due'", "More than ½, because it's on a streak", "Exactly ½", "Impossible to say"], "answer": 2, "explanation": "The coin has no memory. Believing otherwise is the gambler's fallacy. Over many tosses, the proportion of heads evens out, but it doesn't 'correct' earlier ones." },
+        { "type": "numeric", "prompt": "What is the probability of getting at least one head in two tosses of a fair coin?", "answer": 0.75, "tolerance": 0.001, "explanation": "Easier to find the opposite: no heads (TT) has probability ¼, so at least one head is 1 − ¼ = ¾. The 'at least one' trick is a classic shortcut." },
+        { "type": "mcq", "prompt": "How many people do you need in a room for it to be more likely than not that two share a birthday?", "options": ["183", "100", "23", "10"], "answer": 2, "explanation": "The 'birthday paradox': with 23 people there are 253 pairs, each with a chance of matching. The probability passes 50%. Our intuition forgets how fast pairs multiply." },
+        { "type": "tf", "prompt": "If the chance of rain is 30%, the chance of no rain is 70%.", "answer": true, "explanation": "Probabilities of an event and its opposite always add up to 1." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Birthday problem” and “Gambler's fallacy”", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Birthday_problem", "note": "Then read Daniel Kahneman's Thinking, Fast and Slow for more on why our intuitions about chance go wrong." }
+    },
+    {
+      "id": "maths-expected-value",
+      "title": "Expected Value",
+      "blurb": "What a gamble is worth on average.",
+      "intro": "The expected value of a random outcome is its long-run average: multiply each possible result by its probability, then add them up. It's the mathematician's tool for deciding whether a bet is fair.",
+      "questions": [
+        { "type": "mcq", "prompt": "What does 'expected value' mean?", "options": ["The outcome you'll definitely get", "The average result per play if you repeated it many, many times", "The best possible outcome", "The most likely single outcome"], "answer": 1, "explanation": "A single play may be far from the expected value. The expected value of a die roll is 3.5, a number you can never actually roll." },
+        { "type": "numeric", "prompt": "A game pays £10 with probability 0.1, otherwise nothing. What is its expected payout in £?", "answer": 1, "unit": "£", "explanation": "10 × 0.1 + 0 × 0.9 = 1. So paying more than £1 to play loses money on average." },
+        { "type": "numeric", "prompt": "A £2 lottery ticket has a 1-in-a-million chance of winning £1,000,000, and nothing otherwise. What is the expected net gain (win minus cost) in £?", "answer": -1, "unit": "£", "explanation": "Expected winnings are £1,000,000 × 1/1,000,000 = £1, but the ticket costs £2, so the expected net gain is −£1. Lotteries are designed to have negative expected value." },
+        { "type": "numeric", "prompt": "A bag has 3 red and 2 blue marbles. You draw a red one and keep it out. What is the probability the next draw is also red?", "answer": 0.5, "tolerance": 0.001, "explanation": "Now there are 2 red and 2 blue left: 2/4 = ½. When one draw changes the next, the events are not independent." },
+        { "type": "mcq", "prompt": "Why do casinos reliably make money even though some players win?", "options": ["Every bet has a negative expected value for the player, and over many bets averages dominate", "Casinos cheat", "Players are always unlucky", "Probability doesn't apply"], "answer": 0, "explanation": "This is the law of large numbers: over a huge number of bets, results converge toward expected values. The house edge on a roulette spin is small, but reliable." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Expected value” and “Law of large numbers”", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Expected_value", "note": "Also see the 'St Petersburg paradox' for a puzzle about infinite expected value." }
+    },
+    {
+      "id": "maths-calculus-rates",
+      "title": "Calculus I: Rates of Change",
+      "blurb": "How fast is something changing, right now?",
+      "intro": "Calculus was developed independently in the 17th century by Isaac Newton and Gottfried Leibniz. It has two big ideas. The first, differentiation, answers: how fast is something changing at this exact instant?",
+      "questions": [
+        { "type": "numeric", "prompt": "A car travels 150 km in 2 hours. What was its average speed in km/h?", "answer": 75, "unit": "km/h", "explanation": "Average rate of change = change in distance ÷ change in time = 150 ÷ 2 = 75 km/h. On a graph of distance against time, this is the slope of a straight line between two points." },
+        { "type": "mcq", "prompt": "What does a car's speedometer show, mathematically?", "options": ["The average speed over the whole journey", "The derivative of position with respect to time: the rate of change right now", "The total distance", "The acceleration"], "answer": 1, "explanation": "The speedometer reports instantaneous speed. Calculus gives a rigorous meaning to 'speed at a single instant', which puzzled thinkers since the Greek philosopher Zeno." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "Derivative", "right": "The instantaneous rate of change at a point" }, { "left": "Tangent line", "right": "A line that just touches a curve with the same slope as the curve" }, { "left": "Average rate of change", "right": "Change over a whole interval (the slope of a secant)" }, { "left": "Limit", "right": "The value something approaches as a step shrinks toward zero" }], "explanation": "To get the derivative, take the average rate over a smaller and smaller interval; the limit of that process is the instantaneous rate." },
+        { "type": "numeric", "prompt": "The derivative of x² is 2x. What is the slope of the curve y = x² at x = 3?", "answer": 6, "explanation": "Plug in x = 3: 2 × 3 = 6. At x = 3 the curve is rising 6 units for every 1 unit moved to the right." },
+        { "type": "tf", "prompt": "Newton and Leibniz each invented calculus independently, and argued over who deserved the credit.", "answer": true, "explanation": "A bitter priority dispute followed, though historians now agree that each reached it independently. We use Leibniz's notation (dy/dx) today." }
+      ],
+      "goDeeper": { "title": "3Blue1Brown: “Essence of Calculus” (YouTube series)", "kind": "video", "url": "https://www.3blue1brown.com/topics/calculus", "note": "A gorgeous visual introduction. Start with Chapter 1." }
+    },
+    {
+      "id": "maths-calculus-area",
+      "title": "Calculus II: Accumulation",
+      "blurb": "Adding up infinitely many tiny pieces.",
+      "intro": "The second big idea of calculus is integration: adding up many tiny contributions to get a total. The simplest picture is finding the area under a curve. And, remarkably, it turns out to be the reverse of differentiation.",
+      "questions": [
+        { "type": "numeric", "prompt": "A car drives at a constant 60 km/h for 3 hours. What is the area under its speed–time graph, in km?", "answer": 180, "unit": "km", "explanation": "The area of the rectangle is 60 × 3 = 180. The area under a speed–time graph is the total distance travelled." },
+        { "type": "order", "prompt": "Put the idea of how an integral finds an area in order.", "items": ["Slice the region under the curve into thin strips", "Treat each strip as a rectangle and find its area", "Add up all the rectangle areas", "Make the strips thinner and thinner; the totals approach the exact area"], "explanation": "The integral is the limit of this process as the strips become infinitely thin." },
+        { "type": "numeric", "prompt": "What is the area under the horizontal line y = 2, from x = 0 to x = 5?", "answer": 10, "explanation": "It is a rectangle 5 wide and 2 tall: 5 × 2 = 10." },
+        { "type": "fill", "prompt": "Differentiation and ___ are opposite (inverse) operations.", "answer": "integration", "bank": ["integration", "addition", "division", "limits"], "accept": ["integrating"], "explanation": "This is the Fundamental Theorem of Calculus: differentiate an accumulated total and you get back the rate that built it. It connects the two halves of calculus." },
+        { "type": "mcq", "prompt": "Which real-world question is naturally answered by integration?", "options": ["How fast is the car going right now?", "How much water has flowed into a tank, given the flow rate over time?", "What is the slope of a hill at one spot?", "Which of two numbers is bigger?"], "answer": 1, "explanation": "Accumulating a rate over time gives a total. Integration is how we get from rate to total, and differentiation from total to rate." }
+      ],
+      "goDeeper": { "title": "Steven Strogatz, Infinite Powers", "kind": "book", "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus", "note": "An accessible book on the story and ideas of calculus." }
+    }
+  ]
+}

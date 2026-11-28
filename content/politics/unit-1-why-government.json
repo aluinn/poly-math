@@ -1,0 +1,65 @@
+{
+  "id": "pol-1",
+  "subject": "politics",
+  "title": "Why Have a Government?",
+  "description": "The big ideas behind the modern state, and the left–right map.",
+  "lessons": [
+    {
+      "id": "pol-hobbes-leviathan",
+      "title": "Hobbes: Life Without a State",
+      "blurb": "Why even a harsh ruler might beat no ruler.",
+      "intro": "Thomas Hobbes (1588–1679) wrote Leviathan (1651) during the English Civil War. He asked: what would human life be like with no government at all? His answer was grim, and from it he built an argument for strong state power.",
+      "questions": [
+        { "type": "mcq", "prompt": "Hobbes imagined a 'state of nature'. What is that?", "options": ["A peaceful forest society", "Life with no government or enforceable laws", "The rule of a king", "A kind of democracy"], "answer": 1, "explanation": "The state of nature is a thought experiment: take away government, police and courts — what happens? It is a tool for working out what government is for." },
+        { "type": "fill", "prompt": "Hobbes said that in the state of nature life would be 'solitary, poor, nasty, brutish, and ___'.", "answer": "short", "bank": ["short", "long", "hard", "lonely"], "explanation": "With no security, no one can safely farm, build or trade — so no industry, arts or society, 'and the life of man, solitary, poor, nasty, brutish, and short'." },
+        { "type": "mcq", "prompt": "Why, for Hobbes, would people in the state of nature fight?", "options": ["Because they are evil by nature", "Competition, mutual fear and the desire for glory, with nobody to enforce peace", "Because religion demands it", "Because there are too many laws"], "answer": 1, "explanation": "Hobbes didn't say people are wicked. Rough equality plus scarce resources plus fear of attack leads rational people to strike first — a 'war of all against all'." },
+        { "type": "order", "prompt": "Put Hobbes' argument in order.", "items": ["With no government, life is a constant fear of violent death", "Rational people want peace and security above all", "They agree to give up some freedom to a sovereign with the power to enforce the rules", "The sovereign's authority rests on this agreement: the social contract"], "explanation": "A social contract is an agreement, real or imagined, to accept authority in return for security. Hobbes thought the sovereign needed near-absolute power to keep the peace." },
+        { "type": "tf", "prompt": "Hobbes argued that citizens may rebel whenever the ruler makes a mistake.", "answer": false, "explanation": "Hobbes thought a weak government was the greatest danger. The one exception: you may resist if the ruler threatens your life, since protection was the whole point." },
+        { "type": "mcq", "prompt": "What is the strongest objection to Hobbes?", "options": ["Strong rulers can themselves be the threat — who protects us from the sovereign?", "He ignored the Civil War", "He wanted no government", "He believed in too many freedoms"], "answer": 0, "explanation": "This is Locke's reply (next lesson). Hobbes' defenders say that the risk of tyranny is smaller than the risk of anarchy, and that civil wars tend to be worse than bad governments." }
+      ],
+      "goDeeper": { "title": "Hobbes, Leviathan (chapters 13–17)", "kind": "book", "url": "https://plato.stanford.edu/entries/hobbes-moral/", "note": "Chapter 13 describes the state of nature. It's vivid and short." }
+    },
+    {
+      "id": "pol-locke-consent",
+      "title": "Locke: Rights and Consent",
+      "blurb": "Government exists to protect rights — or it loses its claim to rule.",
+      "intro": "John Locke (1632–1704) published Two Treatises of Government (1689), shortly after Britain's Glorious Revolution of 1688. He drew a very different lesson from the state of nature than Hobbes did, and his ideas shaped the American Declaration of Independence.",
+      "questions": [
+        { "type": "match", "prompt": "Match each Locke idea with its meaning.", "pairs": [{ "left": "Natural rights", "right": "Rights we have before any government: life, liberty, property" }, { "left": "Consent of the governed", "right": "Government's authority comes from the people's agreement" }, { "left": "Limited government", "right": "Rulers are bound by law and by the purpose of protecting rights" }, { "left": "Right of revolution", "right": "People may replace a government that violates their rights" }], "explanation": "Locke's list in his own words: 'life, liberty and estate'. The American Declaration (1776) echoes this with 'life, liberty and the pursuit of happiness'." },
+        { "type": "mcq", "prompt": "How is Locke's state of nature different from Hobbes'?", "options": ["It is a state of constant war", "It has a law of nature, but no neutral judge or enforcer, which makes it insecure", "It is perfectly safe", "It has a king"], "answer": 1, "explanation": "For Locke, people are bound by a moral law of nature even before government. But with no impartial judge, disputes get messy — so we create government to fix that inconvenience." },
+        { "type": "tf", "prompt": "For Locke, a government that systematically violates people's rights can legitimately be resisted.", "answer": true, "explanation": "Government is a trust. If rulers break it, the people may remove them. Locke's Treatises, published in 1689, were widely read as a defence of the 1688 removal of James II." },
+        { "type": "fill", "prompt": "Locke argued that legitimate government rests on the ___ of the governed.", "answer": "consent", "bank": ["consent", "wealth", "tradition", "strength"], "explanation": "This idea — that rulers need the people's agreement — became the root of modern liberal democracy." },
+        { "type": "mcq", "prompt": "Which question is a fair challenge to Locke's account of consent?", "options": ["Did most people ever actually consent to their government?", "Did Locke know about the Civil War?", "Is property real?", "Was there a king?"], "answer": 0, "explanation": "Locke replied that we give 'tacit consent' just by living under and benefiting from a government. Critics, including David Hume, found this thin." }
+      ],
+      "goDeeper": { "title": "Locke, Second Treatise of Government", "kind": "book", "url": "https://plato.stanford.edu/entries/locke-political/", "note": "Chapters II–V and VIII–IX are the heart of it." }
+    },
+    {
+      "id": "pol-rousseau-general-will",
+      "title": "Rousseau: The General Will",
+      "blurb": "Can you be free while obeying laws?",
+      "intro": "Jean-Jacques Rousseau (1712–1778) opens The Social Contract (1762) with a famous line: 'Man is born free, and everywhere he is in chains.' His question: can we live under laws and still be free? His answer was radical.",
+      "questions": [
+        { "type": "mcq", "prompt": "How does Rousseau think obeying the law can be compatible with freedom?", "options": ["By having a gentle king", "If citizens collectively make the laws they obey, they are obeying themselves", "By avoiding politics", "By paying low taxes"], "answer": 1, "explanation": "For Rousseau, freedom means self-rule: obeying a law you helped make. A people ruled by laws it gives itself is free; being ruled by others' will is not." },
+        { "type": "fill", "prompt": "Rousseau said final authority — sovereignty — belongs to the ___, not to kings.", "answer": "people", "bank": ["people", "church", "judges", "nobles"], "explanation": "This is popular sovereignty. It had huge influence on the French Revolution of 1789 and later democratic movements." },
+        { "type": "match", "prompt": "Match each term with its meaning.", "pairs": [{ "left": "General will", "right": "What the community wants for the common good" }, { "left": "Will of all", "right": "The sum of everyone's private preferences" }, { "left": "Popular sovereignty", "right": "The people hold supreme political authority" }, { "left": "Social contract", "right": "The agreement that creates a political community" }], "explanation": "Rousseau's key distinction is between what each person wants for themselves and what would be best for all of us as citizens." },
+        { "type": "tf", "prompt": "Critics worry that Rousseau's general will could be used to justify forcing individuals to conform.", "answer": true, "explanation": "Rousseau wrote that those who refuse to obey the general will 'shall be forced to be free'. Some critics see a path to tyranny of the majority; defenders say he meant citizens forced to respect their own commitments." },
+        { "type": "mcq", "prompt": "Which statement best contrasts Hobbes, Locke and Rousseau?", "options": ["Hobbes stresses security, Locke stresses rights and consent, Rousseau stresses collective self-rule", "They all agreed on the state of nature", "Only Rousseau used a thought experiment", "Locke wanted absolute monarchy"], "answer": 0, "explanation": "All three use the social contract, but they reach different conclusions about how much power government should have and where its authority comes from." }
+      ],
+      "goDeeper": { "title": "Rousseau, The Social Contract (Book I)", "kind": "book", "url": "https://plato.stanford.edu/entries/rousseau/", "note": "Book I, chapters 1–8, is short and brilliant." }
+    },
+    {
+      "id": "pol-left-right-origins",
+      "title": "Where 'Left' and 'Right' Came From",
+      "blurb": "A seating plan in 1789 that shaped the vocabulary of politics.",
+      "intro": "We say politicians are 'left-wing' or 'right-wing' — but why? It began with a seating arrangement in revolutionary France. Today the labels are shorthand for broad clusters of ideas, and people argue about them. This lesson gives the strongest case each side makes for itself.",
+      "questions": [
+        { "type": "mcq", "prompt": "Where does 'left' and 'right' in politics come from?", "options": ["The 1789 French National Assembly: supporters of the king sat on the president's right, supporters of revolution on the left", "The US Congress", "Ancient Greece", "The Russian Revolution of 1917"], "answer": 0, "explanation": "During the debate on how much power the king should keep, those wanting radical change gathered on the left and defenders of the old order on the right. The labels stuck and spread." },
+        { "type": "match", "prompt": "Match each side to its own best summary of its case.", "pairs": [{ "left": "The left, at its strongest", "right": "Real freedom needs equal opportunity; collective action can fix unfairness" }, { "left": "The right, at its strongest", "right": "Free markets, tradition and personal responsibility create prosperity and stability" }, { "left": "Burke (conservative)", "right": "Reform carefully; inherited institutions hold hard-won wisdom" }, { "left": "Mill / Paine (reformist liberal)", "right": "Individuals should be free; rights should be extended" }], "explanation": "Edmund Burke's Reflections on the Revolution in France (1790) is the founding text of modern conservatism; Thomas Paine's Rights of Man (1791) was the famous reply." },
+        { "type": "tf", "prompt": "Left and right are fixed positions that mean the same thing in every country and century.", "answer": false, "explanation": "What counts as 'left' or 'right' shifts with context. Free-market ideas were once radical, and the labels sit awkwardly on issues like immigration, civil liberties and the environment." },
+        { "type": "mcq", "prompt": "Which statement is the fairest description of the left–right spectrum?", "options": ["It is a tidy scientific measure", "It is a rough shorthand; many people hold views that don't fit neatly onto a single line", "It only applies to the UK", "It has never been criticised"], "answer": 1, "explanation": "Many political scientists add a second axis (e.g. authoritarian–libertarian). A single line is useful shorthand but hides a lot." },
+        { "type": "mcq", "prompt": "Why do many people say the two-sided label can mislead?", "options": ["Because everyone is secretly centrist", "Because a person can be economically left but socially conservative, or vice versa", "Because politics isn't real", "Because the French invented it"], "answer": 1, "explanation": "Real views are rarely a package. Understanding the best arguments on every side — not just your own — is the surest sign of political education." }
+      ],
+      "goDeeper": { "title": "Burke, Reflections on the Revolution in France / Paine, Rights of Man", "kind": "book", "url": "https://en.wikipedia.org/wiki/Left%E2%80%93right_political_spectrum", "note": "Read them as a pair: each was written in answer to the other." }
+    }
+  ]
+}

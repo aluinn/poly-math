@@ -1,0 +1,64 @@
+{
+  "id": "pol-2",
+  "subject": "politics",
+  "title": "How the UK Works",
+  "description": "Laws, votes and the strange British constitution.",
+  "lessons": [
+    {
+      "id": "pol-uk-bill-to-law",
+      "title": "How a Bill Becomes Law",
+      "blurb": "The long road from idea to Act of Parliament.",
+      "intro": "A proposed law is called a bill. If it passes every stage in Parliament and gets Royal Assent, it becomes an Act of Parliament. Most bills that reach Parliament come from the government, and most are introduced in the House of Commons, though they can start in the House of Lords.",
+      "questions": [
+        { "type": "order", "prompt": "Put the main stages of a government bill that starts in the Commons in order.", "items": ["First reading in the Commons (a formal introduction)", "Second reading: MPs debate the bill's main principles", "Committee stage: detailed line-by-line examination", "Report stage and third reading in the Commons", "The House of Lords goes through the same stages", "Royal Assent"], "explanation": "If the Lords amend the bill, it goes back and forth between the Houses until they agree — informally called 'ping-pong'." },
+        { "type": "mcq", "prompt": "What does Royal Assent mean?", "options": ["The monarch formally approves the bill, making it an Act", "The Prime Minister signs it", "The Supreme Court checks it", "The public votes on it"], "answer": 0, "explanation": "By convention the monarch always gives assent: the last time it was refused was by Queen Anne in 1708. It is a formality, but a necessary one." },
+        { "type": "match", "prompt": "Match each term to its meaning.", "pairs": [{ "left": "Green paper", "right": "A consultation document with early ideas" }, { "left": "White paper", "right": "A firmer statement of government policy" }, { "left": "Private member's bill", "right": "A bill introduced by an MP who is not a minister" }, { "left": "Act of Parliament", "right": "A bill that has completed all stages and received Royal Assent" }], "explanation": "Most private members' bills fail for lack of parliamentary time; a few succeed, and some have been historic, such as the 1967 Abortion Act." },
+        { "type": "tf", "prompt": "The House of Lords can block a bill forever.", "answer": false, "explanation": "Under the Parliament Acts of 1911 and 1949, the Commons can pass a bill without the Lords' agreement after a delay of about a year. The Lords can revise and delay, but not ultimately veto most bills." },
+        { "type": "fill", "prompt": "At the ___ stage, MPs examine a bill line by line and can propose amendments.", "answer": "committee", "bank": ["committee", "first", "assent", "report"], "explanation": "Detailed scrutiny happens here, normally in a Public Bill Committee made up of MPs in proportion to party strengths." }
+      ],
+      "goDeeper": { "title": "UK Parliament: “How laws are made”", "kind": "other", "url": "https://www.parliament.uk/about/how/laws/", "note": "Includes a clear diagram of every stage." }
+    },
+    {
+      "id": "pol-electoral-systems",
+      "title": "Electoral Systems",
+      "blurb": "Different ways of turning votes into seats.",
+      "intro": "An electoral system is the set of rules for converting votes into seats. Different rules can give very different results from the same votes. There isn't a single 'correct' system, so here are the best arguments for each.",
+      "questions": [
+        { "type": "mcq", "prompt": "How does First Past the Post (FPTP) work in UK general elections?", "options": ["Voters rank candidates in order", "In each constituency, the candidate with the most votes wins", "Seats are shared out by party's national vote share", "Each party picks its MPs"], "answer": 1, "explanation": "The UK is divided into 650 constituencies. Each elects one MP; the winner needs only the most votes (a plurality), not a majority." },
+        { "type": "match", "prompt": "Match each system with how it works.", "pairs": [{ "left": "First Past the Post", "right": "Most votes wins each single-member seat" }, { "left": "Party-list PR", "right": "Seats are shared in proportion to each party's votes" }, { "left": "Alternative Vote", "right": "Voters rank candidates; lowest are eliminated until someone has a majority" }, { "left": "Additional Member System", "right": "Mixes constituency seats with top-up seats for proportionality" }], "explanation": "The UK uses FPTP for Westminster, a mixed system (AMS) for the Scottish Parliament, and various others for local and devolved elections. Britain rejected AV in a 2011 referendum." },
+        { "type": "mcq", "prompt": "In 2024, Labour won about 34% of votes but about 63% of seats. What does this show?", "options": ["Votes are counted wrongly", "FPTP can give a party a much bigger share of seats than of votes", "Labour cheated", "PR was used"], "answer": 1, "explanation": "FPTP counts winners constituency by constituency, so a party with a modest, well-spread lead wins a large share of seats. Supporters of PR call this unfair; supporters of FPTP call it decisive." },
+        { "type": "mcq", "prompt": "Which is the strongest argument FOR First Past the Post?", "options": ["It always gives seats exactly in proportion to votes", "It is simple, links each MP to a local area, and usually produces a clear single-party government that voters can hold to account", "It guarantees coalitions", "It increases the number of parties"], "answer": 1, "explanation": "Defenders also argue that coalitions formed in backroom deals after the election hand power to people voters never chose." },
+        { "type": "mcq", "prompt": "Which is the strongest argument FOR proportional representation?", "options": ["It makes votes matter more equally: fewer wasted votes and seats that mirror support", "It is always cheaper", "It creates one-party rule", "It removes elections"], "answer": 0, "explanation": "Critics reply that PR can weaken the local link, give small parties a kingmaker role, and make it harder to throw out a government. Both sides are arguing about what elections are *for*." }
+      ],
+      "goDeeper": { "title": "Electoral Reform Society / UK Parliament briefing on voting systems", "kind": "other", "url": "https://en.wikipedia.org/wiki/Electoral_system_of_the_United_Kingdom", "note": "Read a source from each side of the debate, then decide what you think elections are for." }
+    },
+    {
+      "id": "pol-uk-constitution",
+      "title": "The Uncodified Constitution",
+      "blurb": "A constitution you can't point to in one document.",
+      "intro": "Most countries have a single written constitution. The UK doesn't: its rules are spread across Acts of Parliament, court decisions, conventions and tradition. This makes it unusually flexible, and unusually debated.",
+      "questions": [
+        { "type": "mcq", "prompt": "What does 'uncodified' mean?", "options": ["There is no constitution at all", "The rules are not collected in one single document", "It is secret", "It was written in 1215"], "answer": 1, "explanation": "The UK has a constitution; it is just not found in one place. It comes from statutes (like the Bill of Rights 1689), common law, conventions and works of authority." },
+        { "type": "match", "prompt": "Match each source of the UK constitution to an example.", "pairs": [{ "left": "Statute", "right": "Human Rights Act 1998" }, { "left": "Convention", "right": "The monarch always gives Royal Assent" }, { "left": "Common law", "right": "Rights developed by judges' decisions over time" }, { "left": "Authoritative work", "right": "Erskine May on parliamentary procedure" }], "explanation": "Conventions are unwritten rules followed because breaking them would be seen as improper — the courts don't normally enforce them." },
+        { "type": "fill", "prompt": "The idea that Parliament can make or unmake any law is called parliamentary ___.", "answer": "sovereignty", "bank": ["sovereignty", "supremacy of the king", "democracy", "devolution"], "accept": ["supremacy"], "explanation": "A.V. Dicey, the Victorian lawyer, put it this way: Parliament can make any law, and no body can override it. Today, this is shaped by devolution and the Human Rights Act." },
+        { "type": "tf", "prompt": "Because the UK constitution is uncodified, it can be changed by an ordinary Act of Parliament.", "answer": true, "explanation": "There's no special amending procedure. Supporters see flexibility; critics say it gives too much power to whoever has a Commons majority, with fewer entrenched protections." },
+        { "type": "mcq", "prompt": "In 2019 the UK Supreme Court ruled on Boris Johnson's advice to prorogue (suspend) Parliament. What did it decide?", "options": ["It was lawful", "It was unlawful because it prevented Parliament from doing its job without reasonable justification", "Parliament had no power", "The Queen could overrule the court"], "answer": 1, "explanation": "The unanimous ruling (Miller/Cherry) held that the courts can review such decisions, an example of the courts applying constitutional principles without a written text." }
+      ],
+      "goDeeper": { "title": "The Constitution Society / UK Parliament: “The UK constitution”", "kind": "other", "url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom", "note": "Try to find arguments both for and against writing it all down." }
+    },
+    {
+      "id": "pol-separation-of-powers",
+      "title": "Separation of Powers",
+      "blurb": "Splitting power three ways to stop its abuse.",
+      "intro": "In The Spirit of the Laws (1748), the French thinker Montesquieu argued that liberty is safest when power is divided between three branches of government. The idea shaped the US Constitution and still frames debates in the UK.",
+      "questions": [
+        { "type": "match", "prompt": "Match each branch with its job.", "pairs": [{ "left": "Legislature", "right": "Makes the laws" }, { "left": "Executive", "right": "Carries out the laws and runs the government" }, { "left": "Judiciary", "right": "Interprets the law and decides disputes" }, { "left": "Checks and balances", "right": "Each branch limits the others" }], "explanation": "In the UK: Parliament, the Prime Minister and ministers (with civil servants), and the courts. In the US: Congress, the President, and the Supreme Court and other courts." },
+        { "type": "mcq", "prompt": "Why did Montesquieu favour dividing power?", "options": ["It makes government cheaper", "When one person or group holds all of it, they are tempted to abuse it", "It was tradition", "To avoid elections"], "answer": 1, "explanation": "'Power should be a check to power.' If those who make, enforce and judge laws are the same, nothing restrains them." },
+        { "type": "tf", "prompt": "In the UK, ministers must be members of Parliament, so the executive and legislature overlap.", "answer": true, "explanation": "Almost all UK ministers sit in the Commons or Lords. This fusion is a feature of the Westminster system; in the US, officials in the executive branch cannot simultaneously sit in Congress." },
+        { "type": "mcq", "prompt": "Which of these is a UK 'check' on the government?", "options": ["Prime Minister's Questions and select committees", "The right to veto laws", "A written constitution", "Impeachment"], "answer": 0, "explanation": "MPs can question ministers, scrutinise policy in committees and vote against bills. Courts can also review government action (judicial review)." },
+        { "type": "mcq", "prompt": "In 1803 Marbury v. Madison established which US principle?", "options": ["Judicial review: courts can strike down laws that conflict with the Constitution", "Presidential immunity", "Women's suffrage", "States' secession"], "answer": 0, "explanation": "The US Supreme Court claimed the power to void laws that violate the Constitution. In the UK, courts can't strike down Acts of Parliament, but can declare them incompatible with the Human Rights Act." }
+      ],
+      "goDeeper": { "title": "Montesquieu, The Spirit of the Laws (Book XI)", "kind": "book", "url": "https://en.wikipedia.org/wiki/Separation_of_powers", "note": "Book XI, chapter 6 describes the English constitution as Montesquieu saw it." }
+    }
+  ]
+}

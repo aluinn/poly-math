@@ -1,0 +1,64 @@
+{
+  "id": "maths-1",
+  "subject": "maths",
+  "title": "Logic, Sets & Proof",
+  "description": "The building blocks of mathematical thinking.",
+  "lessons": [
+    {
+      "id": "maths-logic-statements",
+      "title": "Statements and “If… then”",
+      "blurb": "The grammar of mathematical reasoning.",
+      "intro": "In logic, a statement is a sentence that is definitely either true or false. We combine statements using 'and', 'or', 'not' and 'if… then'. Getting these right is the foundation of every proof.",
+      "questions": [
+        { "type": "mcq", "prompt": "Which of these is a statement (something that is true or false)?", "options": ["Is it raining?", "Close the door.", "7 is greater than 10.", "x + 2"], "answer": 2, "explanation": "A false claim is still a statement. Questions, commands and bare expressions are not statements because they can't be true or false." },
+        { "type": "match", "prompt": "Match each connective with when it is true.", "pairs": [{ "left": "P and Q", "right": "Only when both P and Q are true" }, { "left": "P or Q (inclusive)", "right": "When at least one of them is true" }, { "left": "not P", "right": "When P is false" }, { "left": "If P then Q", "right": "Always, except when P is true and Q is false" }], "explanation": "Mathematicians use 'or' inclusively: 'P or Q' is true even if both are true. And 'if P then Q' is only broken by one situation: P true but Q false." },
+        { "type": "mcq", "prompt": "“If it is raining, the ground is wet.” Which statement is logically equivalent to this (the contrapositive)?", "options": ["If the ground is wet, it is raining.", "If it is not raining, the ground is not wet.", "If the ground is not wet, it is not raining.", "The ground is wet and it is raining."], "answer": 2, "explanation": "The contrapositive flips and negates both parts, and always has the same truth value. The 'converse' (first option) is not equivalent: sprinklers also make the ground wet." },
+        { "type": "mcq", "prompt": "Is “If 2 is odd, then 5 is even” true or false?", "options": ["True, because the 'if' part is false", "False, because 5 is odd", "Neither", "It cannot be decided"], "answer": 0, "explanation": "An implication is only false when the 'if' part is true and the 'then' part false. Here the 'if' part is false, so the implication is true (logicians call this vacuously true)." },
+        { "type": "numeric", "prompt": "A truth table for 3 statements (P, Q, R) lists every combination of true/false. How many rows does it have?", "answer": 8, "explanation": "Each statement doubles the number of rows: 2 × 2 × 2 = 8. With n statements there are 2ⁿ rows." }
+      ],
+      "goDeeper": { "title": "Stanford Encyclopedia of Philosophy: “Classical Logic”", "kind": "sep", "url": "https://plato.stanford.edu/entries/logic-classical/", "note": "For a gentler start, try Wikipedia's “Truth table” and “Contraposition”." }
+    },
+    {
+      "id": "maths-sets",
+      "title": "Sets and Venn Diagrams",
+      "blurb": "Collections of things — and the maths of overlap.",
+      "intro": "A set is a collection of distinct objects, called its elements. Sets are the language almost all of modern mathematics is written in, from numbers to functions.",
+      "questions": [
+        { "type": "match", "prompt": "Match each set notation with its meaning.", "pairs": [{ "left": "A ∪ B", "right": "Everything in A or B (or both): the union" }, { "left": "A ∩ B", "right": "Only what is in both A and B: the intersection" }, { "left": "A ⊆ B", "right": "Every element of A is also in B: A is a subset of B" }, { "left": "∅", "right": "The empty set: nothing in it" }], "explanation": "Union ∪ looks like a cup collecting everything; intersection ∩ looks like an arch where the sets meet." },
+        { "type": "numeric", "prompt": "Let A = {1, 2, 3, 4} and B = {3, 4, 5}. How many elements are in A ∪ B?", "answer": 5, "explanation": "A ∪ B = {1, 2, 3, 4, 5}. The elements 3 and 4 are in both sets, but we only count each once." },
+        { "type": "numeric", "prompt": "In a class of 30, 18 play football, 15 play tennis and 6 play both. How many play neither?", "answer": 3, "explanation": "Add the two groups and subtract the overlap, which would otherwise be counted twice: 18 + 15 − 6 = 27 play at least one sport, so 30 − 27 = 3 play neither." },
+        { "type": "tf", "prompt": "The empty set is a subset of every set.", "answer": true, "explanation": "A subset needs every one of its elements to be in the other set. The empty set has no elements, so nothing can fail that test." },
+        { "type": "mcq", "prompt": "How many different subsets does the set {a, b, c} have (including ∅ and the set itself)?", "options": ["3", "6", "8", "9"], "answer": 2, "explanation": "Each element is either in or out of a subset: 2 × 2 × 2 = 8. In general a set with n elements has 2ⁿ subsets." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Set (mathematics)” and “Venn diagram”", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Set_(mathematics)", "note": "Then look up Russell's paradox to see why sets are subtler than they look." }
+    },
+    {
+      "id": "maths-proof-basics",
+      "title": "What Counts as a Proof?",
+      "blurb": "Why examples are never enough.",
+      "intro": "A proof is a chain of logical steps showing that a statement must be true, not just that it works in the cases we tried. This is what makes mathematics different from other sciences: its results are certain.",
+      "questions": [
+        { "type": "mcq", "prompt": "Why isn't checking lots of examples a proof?", "options": ["Examples are always wrong", "A pattern might hold for many cases and still fail for one we didn't check", "Proofs must be long", "Examples are only for children"], "answer": 1, "explanation": "A famous case: n² + n + 41 is prime for n = 0, 1, 2, … 39. But at n = 40 it isn't. Evidence is not proof." },
+        { "type": "numeric", "prompt": "Work out n² + n + 41 when n = 40.", "answer": 1681, "explanation": "40² + 40 + 41 = 1600 + 40 + 41 = 1681 = 41 × 41, which is not prime. The pattern broke after 40 correct cases." },
+        { "type": "fill", "prompt": "A claim of the form “for all x…” is disproved by a single ___.", "answer": "counterexample", "bank": ["counterexample", "example", "axiom", "theorem"], "explanation": "One counterexample is enough: to refute 'every prime is odd', point to 2. Disproving something is often much easier than proving it." },
+        { "type": "tf", "prompt": "To prove “every swan is white” we would need to check swans until we are fairly sure.", "answer": false, "explanation": "For a universal claim, 'fairly sure' isn't proof. We need an argument that covers all cases, or else a single black swan refutes it." },
+        { "type": "order", "prompt": "Put this direct proof that the sum of two even numbers is even in order.", "items": ["Let the two numbers be a = 2m and b = 2n, for whole numbers m and n", "Then a + b = 2m + 2n", "So a + b = 2(m + n)", "Since m + n is a whole number, a + b is 2 times a whole number — so it is even"], "explanation": "This is a direct proof: start from the definitions and march logically to the conclusion. It covers every pair of even numbers at once." }
+      ],
+      "goDeeper": { "title": "Book of Proof (Richard Hammack), free online", "kind": "book", "url": "https://www.people.vcu.edu/~rhammack/BookOfProof/", "note": "A friendly first textbook. Chapter 4 covers direct proof." }
+    },
+    {
+      "id": "maths-proof-contradiction",
+      "title": "Proof by Contradiction",
+      "blurb": "Assume the opposite and watch it fall apart.",
+      "intro": "To prove something by contradiction, assume it is false and show that this leads to an absurdity. If the opposite is impossible, the original claim must be true. Two of the most beautiful proofs in history work this way.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the logic of proof by contradiction?", "options": ["Show an example that works", "Assume the claim is false; derive something impossible; conclude the claim is true", "Draw a diagram", "Use a computer"], "answer": 1, "explanation": "If assuming 'not P' leads to a contradiction, then 'not P' can't be true — so P is." },
+        { "type": "order", "prompt": "Put the classic proof that √2 is irrational in order.", "items": ["Suppose √2 = a/b, a fraction in lowest terms", "Squaring gives a² = 2b², so a² is even, which forces a to be even", "Write a = 2k; then b² = 2k², so b is even too", "Now a and b are both even, contradicting 'lowest terms'", "So the assumption was false: √2 is irrational"], "explanation": "Irrational means not expressible as a fraction of whole numbers. This argument, known to the ancient Greeks, was a shock: some lengths cannot be written as ratios." },
+        { "type": "mcq", "prompt": "Euclid proved there are infinitely many primes. He supposed there were finitely many, multiplied them all and added 1. The new number is…", "options": ["Divisible by all of them", "Leaves remainder 1 when divided by any of them, so it has a prime factor not on the list", "Always a perfect square", "Negative"], "answer": 1, "explanation": "A number with remainder 1 on division by every prime on the list must be divisible by some prime NOT on the list. That contradicts the assumption that the list was complete." },
+        { "type": "numeric", "prompt": "Take the primes 2, 3, 5, 7. Compute 2 × 3 × 5 × 7 + 1.", "answer": 211, "explanation": "211 happens to be prime. But product-plus-one isn't always prime: 2·3·5·7·11·13 + 1 = 30031 = 59 × 509. Euclid only needs it to have some new prime factor." },
+        { "type": "tf", "prompt": "Euclid's argument shows that the product of the primes plus one is always itself prime.", "answer": false, "explanation": "It shows only that a prime not on the list must exist (a factor of the new number). That is enough for the proof." }
+      ],
+      "goDeeper": { "title": "G. H. Hardy, A Mathematician's Apology", "kind": "book", "url": "https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology", "note": "Hardy praises both of these proofs as models of elegance." }
+    }
+  ]
+}

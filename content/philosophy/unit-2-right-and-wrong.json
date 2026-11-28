@@ -1,0 +1,66 @@
+{
+  "id": "phil-2",
+  "subject": "philosophy",
+  "title": "Right & Wrong",
+  "description": "Three great theories of how we ought to act.",
+  "lessons": [
+    {
+      "id": "phil-kant-categorical-imperative",
+      "title": "Kant's Categorical Imperative",
+      "blurb": "Could everyone do what you're about to do?",
+      "intro": "Immanuel Kant (1724–1804) argued that morality is about duty and reason, not consequences. His test for right action, from the Groundwork of the Metaphysics of Morals (1785), is called the categorical imperative — an imperative being a command, and 'categorical' meaning it applies whatever you happen to want.",
+      "questions": [
+        { "type": "mcq", "prompt": "Which of these is a hypothetical (not categorical) imperative?", "options": ["If you want to be healthy, exercise", "Never treat people merely as a means", "Act only on rules you could will for everyone", "Keep your promises"], "answer": 0, "explanation": "A hypothetical imperative depends on a goal: 'if you want X, do Y'. A categorical imperative commands regardless of your goals — morality, for Kant, binds everyone, whatever they desire." },
+        { "type": "fill", "prompt": "Kant's first formulation: act only on a rule you could will to become a universal ___.", "answer": "law", "bank": ["law", "habit", "hope", "custom"], "explanation": "This is the 'universal law' formulation. Kant calls the rule behind an action its maxim, and asks whether you could consistently want everyone to act on it." },
+        { "type": "mcq", "prompt": "Why does Kant say it's wrong to make a false promise to get out of debt?", "options": ["It might upset the lender", "If everyone did it, promises would stop being believed, so the practice would collapse", "It would be illegal", "The lender might find out"], "answer": 1, "explanation": "The false promise only works because most people keep their promises. Universalise it and the whole institution of promising dissolves — so the maxim defeats itself." },
+        { "type": "tf", "prompt": "Kant held that an action is right if it produces the greatest total happiness.", "answer": false, "explanation": "That is utilitarianism. Kant judges actions by the principle behind them and by duty, not by their results." },
+        { "type": "match", "prompt": "Match each Kantian idea with its meaning.", "pairs": [{ "left": "Maxim", "right": "The personal rule behind an action" }, { "left": "Universal law test", "right": "Could everyone act on your maxim?" }, { "left": "Humanity formula", "right": "Treat people as ends, never merely as means" }, { "left": "Good will", "right": "Acting from duty; the one thing good without qualification" }], "explanation": "The humanity formula is a second version of the imperative: people have dignity, so using someone purely as a tool for your goals fails to respect them as a rational being." },
+        { "type": "mcq", "prompt": "What is a common objection to Kant's ethics?", "options": ["It ignores reason", "Its strict rules can seem too rigid when duties conflict or when lying would save a life", "It depends on religion", "It only applies to philosophers"], "answer": 1, "explanation": "Kant notoriously held that even lying to a murderer at the door is wrong. Many philosophers find this implausible and ask how to resolve conflicts between duties." }
+      ],
+      "goDeeper": { "title": "Stanford Encyclopedia of Philosophy: “Kant's Moral Philosophy”", "kind": "sep", "url": "https://plato.stanford.edu/entries/kant-moral/", "note": "Or read the short Groundwork itself — Section II has the imperatives." }
+    },
+    {
+      "id": "phil-mill-utilitarianism",
+      "title": "Mill's Utilitarianism",
+      "blurb": "The right act makes the most people happiest.",
+      "intro": "Utilitarianism says the right action is the one with the best overall consequences — roughly, the most happiness and least suffering for everyone affected. Jeremy Bentham (1748–1832) founded it; his follower John Stuart Mill (1806–1873) refined it in Utilitarianism (1863).",
+      "questions": [
+        { "type": "mcq", "prompt": "How does a utilitarian decide whether an action is right?", "options": ["By whether it follows a rule", "By whether it maximises overall happiness or well-being", "By the intentions of whoever acts", "By what tradition says"], "answer": 1, "explanation": "Utilitarianism is a form of consequentialism: only outcomes matter, and everyone's happiness counts equally — including strangers'." },
+        { "type": "match", "prompt": "Match the person or term to its meaning.", "pairs": [{ "left": "Jeremy Bentham", "right": "Measured pleasure by quantity: intensity, duration and so on" }, { "left": "John Stuart Mill", "right": "Argued some pleasures are higher in quality than others" }, { "left": "Act utilitarianism", "right": "Judge each individual action by its consequences" }, { "left": "Rule utilitarianism", "right": "Follow the rules that generally maximise happiness" }], "explanation": "Bentham said 'pushpin is as good as poetry' if it gives equal pleasure. Mill disagreed — which is why his version is often seen as more humane." },
+        { "type": "tf", "prompt": "Mill thought all pleasures differ only in quantity, never in quality.", "answer": false, "explanation": "Mill argued that intellectual and moral pleasures are higher in quality. His famous line: better to be Socrates dissatisfied than a fool satisfied." },
+        { "type": "fill", "prompt": "Mill's principle says actions are right in proportion as they promote ___.", "answer": "happiness", "bank": ["happiness", "wealth", "duty", "power"], "explanation": "He called this the Greatest Happiness Principle. By 'happiness' he meant pleasure and the absence of pain." },
+        { "type": "order", "prompt": "Put a utilitarian decision in order.", "items": ["List the options available", "Estimate the consequences of each for everyone affected", "Weigh the total happiness against the total suffering", "Choose the option with the best overall balance"], "explanation": "In practice this is hard — we can't predict everything — which is one reason rule utilitarians prefer reliable rules like 'keep promises'." },
+        { "type": "mcq", "prompt": "A well-known objection to utilitarianism is that it…", "options": ["Cares too little about consequences", "Could justify harming an innocent person if that increased total happiness", "Ignores happiness", "Only counts the interests of the powerful"], "answer": 1, "explanation": "Critics say this treats individuals as interchangeable and ignores rights. Defenders reply that respecting rights usually maximises happiness in the long run." }
+      ],
+      "goDeeper": { "title": "John Stuart Mill, Utilitarianism (1863)", "kind": "book", "url": "https://plato.stanford.edu/entries/mill/", "note": "It's short — about 70 pages — and clear. Chapter 2 is the core." }
+    },
+    {
+      "id": "phil-aristotle-virtue",
+      "title": "Aristotle on Virtue",
+      "blurb": "Ethics as becoming a certain kind of person.",
+      "intro": "Aristotle (384–322 BC), Plato's student, asked a different question from Kant and Mill. Instead of 'What should I do?' he asked 'What kind of person should I be?' In the Nicomachean Ethics, he argues that a good life is a life of virtue.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is the central question of virtue ethics?", "options": ["What rules must I follow?", "What will produce the best results?", "What kind of person should I be?", "What do the gods demand?"], "answer": 2, "explanation": "Virtue ethics focuses on character. A good action is what a virtuous person would do, from a settled good character." },
+        { "type": "fill", "prompt": "Aristotle's word for the highest human good, often translated as flourishing, is ___.", "answer": "eudaimonia", "bank": ["eudaimonia", "hedone", "logos", "ataraxia"], "accept": ["eudaemonia"], "explanation": "Eudaimonia is not a feeling but a whole life lived well — using our distinctive human capacity for reason in accordance with virtue." },
+        { "type": "match", "prompt": "Match each virtue to the extremes it sits between.", "pairs": [{ "left": "Courage", "right": "Between cowardice and recklessness" }, { "left": "Generosity", "right": "Between stinginess and wastefulness" }, { "left": "Truthfulness", "right": "Between boasting and false modesty" }, { "left": "Temperance", "right": "Between self-indulgence and insensitivity" }], "explanation": "This is Aristotle's doctrine of the mean: each virtue is the right amount of something, flanked by a vice of excess and a vice of deficiency." },
+        { "type": "tf", "prompt": "Aristotle thought virtues are acquired by practice and habit.", "answer": true, "explanation": "'We become just by doing just acts.' Like learning an instrument, we become brave or honest by repeatedly doing brave or honest things, until it becomes second nature." },
+        { "type": "mcq", "prompt": "What does Aristotle mean by the 'mean'?", "options": ["Always do the average thing", "Moderation in everything, including honesty", "The fitting response for this person in this situation, avoiding excess and deficiency", "Whatever most people do"], "answer": 2, "explanation": "The mean is relative to us and the situation, and found by practical wisdom (phronesis). Being 'moderately honest' would not be a virtue at all." }
+      ],
+      "goDeeper": { "title": "Aristotle, Nicomachean Ethics (Books I–II)", "kind": "book", "url": "https://plato.stanford.edu/entries/aristotle-ethics/", "note": "The SEP entry is a clear map of the whole work." }
+    },
+    {
+      "id": "phil-trolley-problem",
+      "title": "The Trolley Problem",
+      "blurb": "Would you pull the lever? Would you push the man?",
+      "intro": "A runaway trolley will kill five people on the track. You can pull a lever to divert it onto a side track, where it will kill one person instead. Philippa Foot introduced a case like this in 1967; Judith Jarvis Thomson developed it in the 1970s. It is now philosophy's most famous thought experiment.",
+      "questions": [
+        { "type": "mcq", "prompt": "What is a thought experiment?", "options": ["A scientific test done in a lab", "An imagined scenario designed to test our principles and intuitions", "A kind of survey", "A poem about a problem"], "answer": 1, "explanation": "By stripping a case down to its essentials, philosophers can see which factors affect our moral judgements — here, the difference between killing and letting die, or between means and side effects." },
+        { "type": "tf", "prompt": "In the 'footbridge' version (pushing a large man onto the track to stop the trolley), people's answers differ sharply from the lever version.", "answer": true, "explanation": "In many surveys, most people would pull the lever but not push the man — even though the numbers are identical (five saved, one lost). That gap is the puzzle." },
+        { "type": "mcq", "prompt": "What would a straightforward utilitarian say about the lever and the footbridge?", "options": ["Pull, but don't push", "Neither: never kill", "Both are permissible if each saves more lives", "It depends on the person's age"], "answer": 2, "explanation": "A pure utilitarian counts only outcomes: one death is better than five either way. That the answers feel different to us suggests other factors matter, or that our instincts mislead us." },
+        { "type": "match", "prompt": "Match each concept with its meaning.", "pairs": [{ "left": "Consequentialism", "right": "Rightness depends on outcomes" }, { "left": "Deontology", "right": "Some acts are forbidden whatever the outcome" }, { "left": "Doctrine of double effect", "right": "Harm as a side effect may be allowed; harm as a means is not" }, { "left": "Moral intuition", "right": "A gut sense that something is right or wrong" }], "explanation": "The doctrine of double effect is one attempt to explain the lever/footbridge gap: with the lever, the death is a side effect; with the push, the man's body is used as a means." },
+        { "type": "mcq", "prompt": "Who first introduced a trolley-style case in 1967?", "options": ["Philippa Foot", "John Rawls", "Immanuel Kant", "Bertrand Russell"], "answer": 0, "explanation": "Foot used it in a paper on the ethics of abortion. The name 'trolley problem' came later, from Thomson." }
+      ],
+      "goDeeper": { "title": "Wikipedia: “Trolley problem”", "kind": "wikipedia", "url": "https://en.wikipedia.org/wiki/Trolley_problem", "note": "For the original, read Foot's 'The Problem of Abortion and the Doctrine of the Double Effect' (1967)." }
+    }
+  ]
+}
