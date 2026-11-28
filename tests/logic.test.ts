@@ -6,7 +6,7 @@ import { defaultProgress, applyLessonResult, applyReviewResult, reconcileStreak,
 import { gradeReview, newReviewItem } from "../lib/srs";
 import { grade, parseNumber } from "../lib/grade";
 import { addDays } from "../lib/dates";
-import type { Progress } from "../lib/types";
+import type { Progress, Question } from "../lib/types";
 
 const perfect = (n = 5) => ({ results: Array(n).fill(true), questionIds: Array.from({ length: n }, (_, i) => `l#${i}`) });
 
@@ -102,11 +102,11 @@ test("numeric grading understands fractions, percentages and commas", () => {
   assert.equal(parseNumber("25%"), 0.25);
   assert.equal(parseNumber("1,000"), 1000);
   assert.equal(parseNumber("-3.5"), -3.5);
-  const q = { type: "numeric", prompt: "", explanation: "x", answer: 0.25, tolerance: 0.001 } as const;
+  const q: Question = { type: "numeric", prompt: "", explanation: "x", answer: 0.25, tolerance: 0.001 };
   assert.ok(grade(q, "1/4") && grade(q, "25%") && grade(q, ".25") && !grade(q, "0.3"));
 });
 
 test("fill-in-the-blank ignores case, punctuation and leading 'the'", () => {
-  const q = { type: "fill", prompt: "___", explanation: "x", answer: "social contract", accept: ["The Social Contract"] } as const;
+  const q: Question = { type: "fill", prompt: "___", explanation: "x", answer: "social contract", accept: ["The Social Contract"] };
   assert.ok(grade(q, "Social Contract") && grade(q, "the social contract!") && !grade(q, "contract"));
 });
