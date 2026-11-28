@@ -145,7 +145,7 @@ export function PathMap({ subject }: { subject: SubjectId }) {
           return (
             <div key={r.lesson.id} className="flex w-full flex-col items-center">
               {first && <UnitBanner n={unitNo} r={r} />}
-              <div className="relative mb-5 flex w-full flex-col items-center" style={{ transform: `translateX(${offset}px)` }}>
+              <div className={`relative mb-5 flex w-full flex-col items-center ${isCurrent && !first ? "mt-9" : ""}`} style={{ transform: `translateX(${offset}px)` }}>
                 {isCurrent && !isOpen && <StartBubble />}
                 <NodeButton r={r} i={i} />
                 {stateOf(r, i) === "completed" && <Stars r={r} />}
