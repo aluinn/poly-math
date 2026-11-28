@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useStore } from "@/lib/store";
 import { dueReviewIds } from "@/lib/review";
 import { Icon } from "./ui";
+import { Logo } from "./Logo";
 
 const NAV = [
   { href: "/", label: "Learn", icon: "path" },
@@ -27,8 +28,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="min-h-dvh md:pl-60">
       {/* Desktop sidebar */}
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 flex-col border-r-2 border-line bg-bg p-5 md:flex">
-        <Link href="/" className="mb-8 mt-2 block font-serif text-3xl font-bold tracking-tight">
-          Poly<span className="text-[#a78bfa]">math</span>
+        <Link href="/" className="mb-9 mt-2 block" aria-label="Polymath home">
+          <Logo />
         </Link>
         <nav className="flex flex-col gap-1.5">
           {items.map((n) => (
