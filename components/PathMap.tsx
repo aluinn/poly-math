@@ -135,7 +135,7 @@ export function PathMap({ subject }: { subject: SubjectId }) {
   return (
     <>
       {/* ───────── Phone: vertical winding path ───────── */}
-      <div className="flex flex-col items-center overflow-x-clip pb-10 pt-2 lg:hidden">
+      <div className="flex flex-col items-center overflow-x-clip pb-10 pt-2 sm:hidden">
         {refs.map((r, i) => {
           const first = i === 0 || refs[i - 1].unit.id !== r.unit.id;
           const unitNo = units.findIndex((u) => u.id === r.unit.id) + 1;
@@ -160,7 +160,7 @@ export function PathMap({ subject }: { subject: SubjectId }) {
       </div>
 
       {/* ───────── Laptop: each unit is a horizontal row ───────── */}
-      <div className="hidden space-y-10 pb-12 lg:block">
+      <div className="hidden space-y-10 pb-12 sm:block">
         {units.map((u, ui) => {
           const openItem = u.items.find((r) => r.lesson.id === open);
           const doneInUnit = u.items.filter(done).length;
