@@ -82,6 +82,7 @@ npm run dev        # http://localhost:3000, auto-refreshes and watches /content
 | `npm run content` | Check your lesson files and report mistakes in plain English. |
 | `npm run build` | Make the production build (what Vercel runs). |
 | `npm run icons` | Redraw the app icons. |
+| `npm run artifact` | Bundle the whole app (all lessons included) into one self-contained file, `dist-artifact/polymath.html`, for publishing as a Claude artifact. |
 
 ## Install it as an app
 

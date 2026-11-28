@@ -10,7 +10,8 @@
     "start": "next start",
     "icons": "node scripts/make-icons.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "artifact": "node scripts/build-artifact.mjs"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",
@@ -23,6 +24,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",

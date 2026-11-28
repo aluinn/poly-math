@@ -12,6 +12,7 @@ import {
 } from "./progress";
 import { toDateKey } from "./dates";
 import { feedback } from "./feedback";
+import { EMBED } from "./embed";
 
 interface Store {
   /** false until saved progress has been read from the device */
@@ -61,7 +62,9 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   // Keep the page's colour theme in sync.
   useEffect(() => {
-    document.documentElement.dataset.theme = progress.settings.theme;
+    // The embedded (artifact) build keeps its theme on <body> so it never fights the host page's own theme.
+    if (EMBED) document.body.dataset.pmTheme = progress.settings.theme;
+    else document.documentElement.dataset.theme = progress.settings.theme;
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", progress.settings.theme === "dark" ? "#111214" : "#faf7f0");
     try {

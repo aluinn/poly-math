@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { SUBJECTS, getSubject, pathFor, totalLessons } from "@/lib/content";
 import type { SubjectId } from "@/lib/types";
 import { useStore } from "@/lib/store";
+import { getPref, setPref } from "@/lib/prefs";
 import { dueReviewIds } from "@/lib/review";
 import { StatsBar } from "@/components/StatsBar";
 import { PathMap } from "@/components/PathMap";
@@ -16,7 +17,7 @@ export default function HomePage() {
 
   // Remember the last subject you were on.
   useEffect(() => {
-    const saved = localStorage.getItem("polymath:subject") as SubjectId | null;
+    const saved = getPref("polymath:subject") as SubjectId | null;
     if (saved && available.some((s) => s.id === saved)) setSubjectId(saved);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -43,7 +44,7 @@ export default function HomePage() {
                 onClick={() => {
                   fx("tap");
                   setSubjectId(s.id);
-                  localStorage.setItem("polymath:subject", s.id);
+                  setPref("polymath:subject", s.id);
                 }}
                 className="flex flex-none items-center gap-2 rounded-full border-2 px-3.5 py-2 text-sm font-bold transition-colors disabled:opacity-40"
                 style={
@@ -115,7 +116,7 @@ export default function HomePage() {
                   onClick={() => {
                     fx("tap");
                     setSubjectId(s.id);
-                    localStorage.setItem("polymath:subject", s.id);
+                    setPref("polymath:subject", s.id);
                   }}
                   className="block w-full rounded-xl p-2.5 text-left transition-colors hover:bg-surface2 disabled:opacity-40"
                   style={active ? { background: `color-mix(in oklab, ${s.color} 14%, var(--surface))` } : undefined}

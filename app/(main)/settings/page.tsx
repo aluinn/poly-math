@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { useStore } from "@/lib/store";
 import { Icon } from "@/components/ui";
+import { EMBED } from "@/lib/embed";
 
 function Toggle({ on, onChange, label, hint }: { on: boolean; onChange: (v: boolean) => void; label: string; hint?: string }) {
   return (
@@ -123,11 +124,11 @@ export default function SettingsPage() {
       <section className="card mt-5 p-5">
         <h2 className="font-serif text-xl font-bold">Back up your progress</h2>
         <p className="mb-4 text-sm text-muted">
-          Your progress lives only on this device. Download a backup now and then — and use it to move to a new phone or computer.
+          Your progress lives only in this browser. {EMBED ? "Copy a backup now and then, and paste it somewhere safe" : "Download a backup now and then"} — and use it to move to a new phone or computer.
         </p>
         <div className="grid grid-cols-2 gap-3">
-          <button type="button" className="btn btn-ghost" onClick={download}>
-            <Icon name="download" className="h-5 w-5" /> Export
+          <button type="button" className="btn btn-ghost" onClick={EMBED ? copy : download}>
+            <Icon name="download" className="h-5 w-5" /> {EMBED ? "Copy backup" : "Export"}
           </button>
           <button type="button" className="btn btn-ghost" onClick={() => fileRef.current?.click()}>
             <Icon name="upload" className="h-5 w-5" /> Import
@@ -144,7 +145,7 @@ export default function SettingsPage() {
             e.target.value = "";
           }}
         />
-        <details className="mt-4 text-sm">
+        <details className="mt-4 text-sm" open={EMBED}>
           <summary className="cursor-pointer font-bold text-muted">Trouble with files? Use copy &amp; paste</summary>
           <div className="mt-3 space-y-3">
             <button type="button" className="btn btn-ghost w-full" onClick={copy}>
