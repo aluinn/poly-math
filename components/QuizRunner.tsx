@@ -97,7 +97,7 @@ export function QuizRunner({ items, accent, retryMissed, onFinish, onExit }: Pro
     q.type === "match" && typeof answer === "object" && answer && !Array.isArray(answer) ? answer.mistakes : 0;
 
   return (
-    <div className="fixed inset-0 flex flex-col bg-bg" style={{ ["--accent" as string]: accent }}>
+    <div className="fixed inset-0 z-50 flex flex-col bg-bg" style={{ ["--accent" as string]: accent }}>
       {/* Top bar */}
       <div className="pt-safe">
         <div className="mx-auto flex w-full max-w-2xl items-center gap-4 px-4 py-4">

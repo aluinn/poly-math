@@ -72,7 +72,7 @@ export function Celebration(p: CelebrationProps) {
   }, [fx]);
 
   return (
-    <div className="fixed inset-0 overflow-y-auto bg-bg" style={{ ["--accent" as string]: p.accent }}>
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-bg" style={{ ["--accent" as string]: p.accent }}>
       <Confetti colors={[p.accent, "#f5b942", "#5fc08a", "#f472b6", "#38bdf8"]} />
       <div className="mx-auto flex min-h-full w-full max-w-lg flex-col px-5 pb-safe pt-safe">
         <div className="flex flex-1 flex-col items-center justify-center py-10 text-center">
